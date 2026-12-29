@@ -79,6 +79,9 @@
 [data-look=kapi] .top .tr .b1{font-size:16px}
 [data-look=kapi] .b1{background:var(--b1);color:var(--b1ink)}[data-look=kapi] .b1.plus{background:var(--plus);color:var(--plusink);box-shadow:inset 0 0 0 1.5px var(--b1)}
 
+/* kaynak yazısı yalnızca Ekler sayfasında */
+body:not([data-v=ekler]) footer{display:none}
+
 /* ---- palet mıknatısı ve renk sırası ---- */
 html{overflow-x:clip}
 #tema{position:absolute;left:0;top:0;z-index:5}
