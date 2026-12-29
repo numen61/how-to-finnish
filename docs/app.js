@@ -99,7 +99,6 @@ function detHtml(w) {
   return `<div class="det">${eqHtml(w)}
 <p class="soft">${w.t === 'b' ? 'Birleşik kelime' : 'Ekle türeyen kelime'}${w.pos ? ', ' + esc(w.pos) : ''}${w.lv ? `, ${esc(w.lv)} seviyesi` : ''}${w.lit ? `. Kelime kelime: ${esc(w.lit)}` : ''}${par ? `. <span lang="fi">${esc(par.w)}</span> (${esc(par.tr)}) kelimesinden` : ''}.</p>
 ${suf ? `<p><b class="suf" lang="fi">${esc(suf.s)}</b> ${esc(suf.tr)}</p>` : ''}
-${w.ex ? `<p class="ex"><b lang="fi">${esc(w.ex)}</b><span>${esc(w.extr)}</span></p>` : ''}
 ${w.c ? `<p class="warn">Bu satır henüz doğrulanmadı${w.c === true ? '' : ': ' + esc(w.c)}.</p>` : ''}
 <div class="detacts">${sayBtn(w.w)}${links.map(r => `<button class="lnk" data-root="${esc(r.id)}"><span lang="fi">${esc(r.w)}</span> ailesine git</button>`).join('')}${status(w) !== 'öğrenildi' ? `<button class="lnk" data-know="${esc(w.id)}">Bunu biliyorum</button>` : ''}</div></div>`;
 }
@@ -298,7 +297,7 @@ function drawFam() {
     const mean = [...a, ...b].filter(p => p.g && p.g !== 'ek').map(p => p.g).join(' + ') || 'ek';
     return `<button data-open="${esc(x.id)}" aria-pressed="${x === w}" style="--t:${tilt(x.w)}deg"><b lang="fi">${a.length ? join(a) + '<u></u>' : ''}${b.length ? '<u></u>' + join(b) : ''}</b><small>${esc(mean)}</small>${lvl(x.lv)}${status(x) ? `<em>${status(x)}</em>` : ''}</button>`;
   };
-  $('#fam').innerHTML = `<div class="door"><div class="top"><h2 lang="fi" aria-label="${esc(r.w)}" style="--n:${r.w.length}">${[...r.w].map((c, i) => `<span class="m${(i + r.w.length) % 4}" style="--t:${((i * 37 + r.w.length * 11) % 13) - 6}deg">${esc(c)}</span>`).join('')}</h2><p class="tr">${esc(r.tr)}${lvl(r.level)}</p>${rootActs(r)}</div>${r.ex || r.note ? `<div class="about">${r.ex ? `<p><b lang="fi">${esc(r.ex)}</b> ${esc(r.extr)}</p>` : ''}${r.note ? `<p>${esc(r.note)}</p>` : ''}</div>` : ''}
+  $('#fam').innerHTML = `<div class="door"><div class="top"><h2 lang="fi" aria-label="${esc(r.w)}" style="--n:${r.w.length}">${[...r.w].map((c, i) => `<span class="m${(i + r.w.length) % 4}" style="--t:${((i * 37 + r.w.length * 11) % 13) - 6}deg">${esc(c)}</span>`).join('')}</h2><p class="tr">${esc(r.tr)}${lvl(r.level)}</p>${rootActs(r)}</div>${r.note ? `<div class="about"><p>${esc(r.note)}</p></div>` : ''}
 <div class="join"><div class="mag" lang="fi" aria-live="polite" style="--n:${w.w.length}">${glossed(w).map(p => `<span class="k-${p.k}">${esc(p.t)}</span>`).join('')}</div>
 <div class="note"><p class="tr">${esc(w.tr)}${lvl(w.lv)}</p>${detHtml(w)}</div></div>
 <div class="tray"><p>Bir parçaya dokun, <b lang="fi">${esc(r.w)}</b> ile birleşsin. Önce ne çıkacağını tahmin et.</p><div>${all.map(piece).join('')}</div></div>
