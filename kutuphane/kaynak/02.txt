@@ -1,0 +1,196 @@
+#tehdä|yapmak|A1|temel fiiller|Gövdesi değişir: tehdä, teen, teki.
+tehtävä|görev, ödev; tekijä|yapan, fail; työntekijä|çalışan, işçi; teko|eylem; teos|eser; tehdas|fabrika; tekeminen|yapma; teeskennellä|-mış gibi yapmak|h
+#tuntea|hissetmek, tanımak|A1|duygular|
+tunne|duygu; tuntua|gibi gelmek, hissedilmek; tunnistaa|tanımak, teşhis etmek; tunnustaa|itiraf etmek; tunnustus|itiraf, takdir; tuntematon|bilinmeyen, tanınmayan; tuttu|tanıdık; asiantuntija|uzman; tunnus|simge, işaret
+#nähdä|görmek|A1|temel fiiller|Gövdesi değişir: nähdä, näen, näki.
+näkyä|görünmek; näyttää|göstermek; näkö|görme duyusu; näköinen|benzeyen, görünümlü; näkymätön|görünmez; näkymä|manzara; näytellä|rol yapmak; näyttelijä|oyuncu; näyttö|ekran, gösterim; näyttely|sergi; hyvännäköinen|yakışıklı, güzel
+#käydä|gidip gelmek, ziyaret etmek|A1|temel fiiller|
+käyttää|kullanmak; käyttö|kullanım; käyttäjä|kullanıcı; käyttäytyä|davranmak; käytös|davranış; kävellä|yürümek; käynti|ziyaret; käynnistää|çalıştırmak, başlatmak; käytävä|koridor; oikeudenkäynti|dava, duruşma
+#elää|yaşamak|A1|temel fiiller|
+elämä|hayat; eläin|hayvan; elävä|canlı; elättää|geçindirmek; elinikä|ömür; elokuva|sinema filmi; elintarvike|gıda maddesi; eläinlääkäri|veteriner; elämäntapa|yaşam tarzı
+#voida|-ebilmek, yapabilmek|A1|temel fiiller|
+voima|güç, kuvvet; voimakas|güçlü; voittaa|kazanmak, yenmek; voittaja|kazanan; voitto|zafer; painovoima|yer çekimi; ilmavoimat|hava kuvvetleri; voittamaton|yenilmez
+#puoli|yarım, taraf|A1|sayılar|
+puolustaa|savunmak; puolustus|savunma; itsepuolustus|kendini savunma; puolue|siyasi parti; puolikas|yarım parça; puolitoista|bir buçuk; ulkopuoli|dış taraf; ulkopuolinen|dışarıdan, dış; äitipuoli|üvey anne; puoliaika|devre (maç)
+#hyvä|iyi|A1|sıfat|
+hyväksyä|kabul etmek, onaylamak; hyvästi|elveda; hyvästellä|vedalaşmak; hyvittää|telafi etmek; hyöty|fayda; hyötyä|yararlanmak; hyödyllinen|faydalı; hyödytön|faydasız; hyvinvointi|refah; hyvännäköinen|yakışıklı, güzel
+#tosi|gerçek, doğru|A1|sıfat|Konuşma dilinde "çok" anlamında da kullanılır: tosi hyvä.
+totuus|hakikat; todellinen|gerçek; todellisuus|gerçeklik; todistaa|kanıtlamak; todistaja|tanık; todiste|kanıt; toteuttaa|gerçekleştirmek; totella|itaat etmek|h; tottua|alışmak|h; tosiasia|olgu, gerçek
+#kunta|belediye, topluluk|A2|toplum|
+kunto|kondisyon, durum|h; yhteiskunta|toplum; ihmiskunta|insanlık; valtakunta|devlet, krallık; henkilökunta|personel; pariskunta|çift (eşler); kunnollinen|düzgün, yeterli|h; aurinkokunta|güneş sistemi; seurakunta|cemaat
+#lähteä|ayrılmak, yola çıkmak|A1|temel fiiller|
+lähtö|kalkış, ayrılış; lähettää|göndermek; lähetys|gönderi, yayın; lähetti|kurye; lähettiläs|elçi; suurlähettiläs|büyükelçi; lähde|kaynak
+#huoli|endişe|A2|duygular|
+huolehtia|ilgilenmek, bakmak; huolestua|endişelenmek; huolestunut|endişeli; huolestuttaa|endişelendirmek; huolellinen|özenli; huolellisesti|özenle; huoleton|kaygısız; huolimaton|dikkatsiz
+#tarkka|kesin, dikkatli|A2|sıfat|
+tarkasti|dikkatle, tam olarak; tarkastaa|denetlemek; tarkastaja|müfettiş; tarkistaa|kontrol etmek; tarkkailla|gözlemlemek; tarkoittaa|demek istemek, anlamına gelmek|h; tarkoitus|amaç, anlam|h; epätarkka|bulanık, kesin olmayan
+#oma|kendi|A1|sıfat|
+omistaa|sahip olmak; omistaja|sahip; omaisuus|mal varlığı; omainen|yakın, akraba; ominainen|özgü; ominaisuus|özellik; omituinen|tuhaf|h; omatunto|vicdan; omahyväinen|kendini beğenmiş; erinomainen|mükemmel|h
+#mieli|zihin, akıl|A2|duygular|
+mielenkiinto|ilgi; mielenkiintoinen|ilginç; mielipide|görüş, fikir; mielikuvitus|hayal gücü; mieletön|akıl almaz, çılgın; mieluusti|memnuniyetle; miellyttää|hoşa gitmek; mielisairas|akıl hastası; vastenmielinen|iğrenç; mielipuoli|deli
+#vara|yedek, imkân|A2|genel|
+varasto|depo; varata|rezervasyon yapmak, ayırmak; varaus|rezervasyon; varoa|dikkat etmek; varovainen|dikkatli; varoittaa|uyarmak; varoitus|uyarı; varakas|varlıklı; varaosa|yedek parça
+#pitää|tutmak, sevmek, gerekmek|A1|temel fiiller|pitää + -sta: hoşlanmak.
+pidellä|tutmak, elde tutmak; pidättää|tutuklamak, alıkoymak; pidätys|tutuklama; mielipide|görüş, fikir; toimenpide|önlem, işlem; kirjanpitäjä|muhasebeci; pitävä|sağlam tutan
+#johtaa|yönetmek, yol açmak|A2|iş|
+johtaja|yönetici, lider; johto|yönetim, kablo; johtua|kaynaklanmak; johdattaa|yol göstermek; johtolanka|ipucu|h; puheenjohtaja|başkan (toplantı, dernek); toimitusjohtaja|genel müdür; johtokunta|yönetim kurulu; johdanto|giriş (metin)
+#syy|sebep, suç|A2|genel|
+syyttää|suçlamak; syyllinen|suçlu; syytön|suçsuz; syyte|suçlama, iddianame; syyttäjä|savcı; syytetty|sanık; syyllisyys|suçluluk; kuolinsyy|ölüm nedeni
+#poika|oğlan, oğul|A1|aile|
+poikaystävä|erkek arkadaş, sevgili; pikkupoika|küçük oğlan; poikamies|bekâr erkek; poikanen|yavru; veljenpoika|erkek yeğen (erkek kardeşin oğlu)
+#onni|mutluluk, şans|A2|duygular|
+onnellinen|mutlu; onnekas|şanslı; onnistua|başarmak; onnistunut|başarılı; onneton|mutsuz; onnettomuus|kaza|h; onnitella|kutlamak, tebrik etmek; onnittelu|tebrik; onnenpekka|şanslı kişi|h
+#mennä|gitmek|A1|temel fiiller|
+meno|gidiş, gider; mennyt|geçmiş; menneisyys|geçmiş zaman; menettää|kaybetmek|h; menetys|kayıp; menestyä|başarılı olmak|h; menestys|başarı|h; menolippu|gidiş bileti
+#painaa|basmak, ağırlığı olmak|A2|genel|
+paino|ağırlık; painava|ağır; paine|basınç, baskı; painostaa|baskı yapmak; painovoima|yer çekimi; verenpaine|tansiyon; painua|çökmek, batmak; painajainen|kâbus|h; painos|baskı (kitap)
+#apu|yardım|A1|toplum|
+auttaa|yardım etmek; avustaa|destek olmak; avustaja|yardımcı, asistan; avuton|çaresiz; avulias|yardımsever; apulainen|yardımcı; apuri|yardımcı, çırak; apuraha|burs, hibe; ensiapu|ilk yardım
+#uskoa|inanmak|A1|duygular|
+usko|inanç; uskomaton|inanılmaz; uskottava|inandırıcı; uskollinen|sadık; uskollisuus|sadakat; uskoton|sadakatsiz; uskonto|din; uskonnollinen|dindar; uskaltaa|cesaret etmek|h
+#toimi|görev, iş|A2|iş|
+toimia|çalışmak, işlemek; toiminta|faaliyet, eylem; toimisto|ofis; toimittaa|teslim etmek, düzenlemek; toimittaja|gazeteci, tedarikçi; toimitus|teslimat, yayın ekibi; toimenpide|önlem, işlem; toimimaton|çalışmayan; liiketoiminta|ticari faaliyet
+#rikkoa|kırmak, bozmak|A2|genel|
+rikos|suç; rikollinen|suçlu; rikollisuus|suç oranı, suçluluk; rikospaikka|suç mahalli; rikostutkija|suç araştırmacısı
+#olla|olmak|A1|temel fiiller|
+olo|hâl, his; olohuone|oturma odası; olento|varlık, yaratık; olemassaolo|var oluş; olettaa|varsaymak|h; oleminen|olma; oleskella|vakit geçirmek, bulunmak; olennainen|temel, esas
+#oikea|doğru, sağ|A1|sıfat|
+oikeasti|gerçekten; oikeus|hak, adalet, mahkeme; oikeastaan|aslında; oikaista|düzeltmek; oikeuttaa|haklı çıkarmak; etuoikeus|ayrıcalık; oikeudenkäynti|dava, duruşma; ihmisoikeus|insan hakkı; oikeinkirjoitus|yazım, imla
+#tila|yer, durum|A2|genel|
+tilanne|durum; tilaisuus|fırsat, etkinlik; tilata|sipariş etmek|h; tilaus|sipariş|h; tilapäinen|geçici; lämpötila|sıcaklık; hätätila|acil durum; maatila|çiftlik; säätila|hava durumu
+#selvä|açık, net|A1|sıfat|Tek başına "tamam, anlaşıldı" demektir.
+selvästi|açıkça; selvittää|açıklığa kavuşturmak; selvitä|belli olmak, atlatmak; selviytyä|hayatta kalmak, üstesinden gelmek; selventää|netleştirmek; epäselvä|belirsiz; ilmiselvä|apaçık; selvitys|açıklama, rapor
+#yksi|bir|A1|sayılar|
+yhteinen|ortak; yhteys|bağlantı; yhteistyö|iş birliği; yhdistää|birleştirmek; yhdistys|dernek; yhtiö|şirket; yksinäinen|yalnız; yksin|tek başına; yksinkertainen|basit; yksityinen|özel, kişisel; yhteensä|toplam
+#kaksi|iki|A1|sayılar|
+kaksitoista|on iki; kaksikymmentä|yirmi; kahdesti|iki kez; kahdestaan|baş başa; kaksonen|ikiz; kakkonen|ikinci, iki numara; kaksinkertainen|iki katı; kaksikielinen|iki dilli
+#kolme|üç|A1|sayılar|
+kolmas|üçüncü; kolmetoista|on üç; kolmekymmentä|otuz; kolmio|üçgen; kolmonen|üç numara; kolmannes|üçte bir; kolmesti|üç kez
+#neljä|dört|A1|sayılar|
+neljäs|dördüncü; neljätoista|on dört; neljäkymmentä|kırk; neljännes|çeyrek; neliö|kare; nelonen|dört numara; neljästi|dört kez
+#viisi|beş|A1|sayılar|viisas (bilge) ile karıştırma.
+viides|beşinci; viisitoista|on beş; viisikymmentä|elli; viitonen|beş numara; viidesti|beş kez; viisisataa|beş yüz
+#kuusi|altı|A1|sayılar|Aynı yazılan kuusi (ladin ağacı) ayrı bir kelimedir.
+kuudes|altıncı; kuusitoista|on altı; kuusikymmentä|altmış; kuutonen|altı numara; kuutio|küp; kuudesti|altı kez
+#arvo|değer|A2|genel|
+arvokas|değerli; arvoton|değersiz; arvoinen|değer, layık; arvostaa|değer vermek; arvostus|saygı, takdir; arvostella|eleştirmek; arvosana|not (okul); arvoisa|sayın
+#määrä|miktar|A2|genel|
+määrätä|emretmek, reçete yazmak; määräys|emir; määrittää|belirlemek; määritellä|tanımlamak; ylimääräinen|fazladan; päämäärä|amaç, hedef; päivämäärä|tarih; lukumäärä|sayı, adet
+#loppu|son|A1|zaman|
+loppua|bitmek; lopettaa|bitirmek, bırakmak; viikonloppu|hafta sonu; lopullinen|kesin, nihai; lopullisesti|kesin olarak; loputon|sonsuz; lopputulos|sonuç; maailmanloppu|kıyamet, dünyanın sonu
+#kunnia|onur, şeref|B1|toplum|
+kunnioittaa|saygı göstermek; kunnioitus|saygı; kunniallinen|onurlu; kunnianhimo|hırs; kunnianhimoinen|hırslı
+#kokea|deneyimlemek, yaşamak|A2|genel|
+kokemus|deneyim; koe|sınav, deney; kokeilla|denemek; kokeilu|deneme; koettaa|çabalamak, denemek; kokenut|deneyimli; kokematon|deneyimsiz; verikoe|kan testi
+#vetää|çekmek|A2|genel|
+veto|çekiş, bahis; vetoketju|fermuar; vetäytyä|geri çekilmek; vetovoima|çekim gücü; yhteenveto|özet; vedota|başvurmak, dayanmak
+#saada|almak, elde etmek|A1|temel fiiller|
+saapua|varmak; saavuttaa|ulaşmak, elde etmek; saavutus|başarı; saattaa|eşlik etmek, olabilir|h; saalis|av, ganimet|h; saattue|konvoy, refakat grubu; saapuminen|varış
+#peli|oyun|A1|hobi|
+pelata|oynamak; pelaaja|oyuncu; pelikenttä|oyun sahası; tasapeli|beraberlik; palapeli|yapboz; uhkapeli|kumar; videopeli|video oyunu; korttipeli|kart oyunu
+#paikka|yer|A1|genel|
+paikallinen|yerel; paikantaa|yerini saptamak; työpaikka|iş yeri; parkkipaikka|park yeri; turvapaikka|sığınma; rikospaikka|suç mahalli; kaatopaikka|çöplük; istumapaikka|oturma yeri; paikata|yamamak|h
+#järki|akıl, mantık|A2|genel|
+järkevä|mantıklı; järjetön|mantıksız; järjestää|düzenlemek; järjestys|düzen, sıra; järjestelmä|sistem; järjestö|örgüt; järjestely|düzenleme
+#asia|mesele, şey|A1|genel|
+asiakas|müşteri; asiantuntija|uzman; asianajaja|avukat; asiakirja|belge; tosiasia|olgu, gerçek; pääasia|asıl mesele; asiallinen|ciddi, yerinde; yksityisasia|özel mesele; asiakaspalvelu|müşteri hizmetleri
+#seura|eşlik, dernek|A2|toplum|
+seurata|takip etmek; seuraava|sonraki; seuraaja|takipçi, halef; seuraus|sonuç; seurustella|flört etmek, birlikte olmak; seuralainen|refakatçi; seurakunta|cemaat; urheiluseura|spor kulübü
+#ottaa|almak|A1|temel fiiller|
+ote|kavrama, alıntı; ottelu|maç|h; otella|müsabaka yapmak|h; otto|alma; yhteydenotto|iletişime geçme
+#nimi|isim|A1|toplum|
+nimetä|adlandırmak, atamak; nimetön|isimsiz; niminen|adlı; sukunimi|soyadı; etunimi|ad, ön ad; lempinimi|lakap; nimikirjoitus|imza; nimittäin|yani, çünkü|h; nimipäivä|isim günü
+#merkki|işaret, marka|A2|dil|
+merkitä|işaretlemek, anlamına gelmek; merkitys|anlam, önem; merkittävä|önemli; merkityksetön|önemsiz; merkillinen|tuhaf|h; esimerkki|örnek; liikennemerkki|trafik işareti; merkintä|kayıt, not
+#kerta|kez, defa|A1|zaman|
+kertoa|anlatmak; kertomus|hikâye, anlatı; kertoja|anlatıcı; kerros|kat; kerrostalo|apartman; yläkerta|üst kat; alakerta|alt kat; kertaus|tekrar; kerrata|tekrar etmek (ders)
+#ikä|yaş|A1|zaman|
+ikäinen|yaşında; alaikäinen|reşit olmayan; täysi-ikäinen|reşit; keski-ikäinen|orta yaşlı; elinikä|ömür; nuoruusikä|gençlik çağı; eläkeikä|emeklilik yaşı; ikäraja|yaş sınırı
+#väki|halk, insanlar|B1|toplum|Eski anlamı "güç"tür; väkivalta buradan gelir.
+väkivalta|şiddet|h; väkijoukko|kalabalık; väkisin|zorla|h; väittää|iddia etmek|h; väite|iddia|h; väitellä|tartışmak|h; väestö|nüfus; jalkaväki|piyade
+#virka|resmî görev|B1|iş|
+virallinen|resmî; virallisesti|resmen; epävirallinen|gayriresmî; virkamies|devlet memuru; virkailija|görevli memur; virasto|resmî daire; virkavalta|resmî makam
+#vapaa|özgür, boş|A1|sıfat|
+vapaus|özgürlük; vapauttaa|serbest bırakmak; vapautua|serbest kalmak; vapaasti|serbestçe; vapaaehtoinen|gönüllü; vapaa-aika|boş zaman; vapaapäivä|izin günü
+#tulla|gelmek|A1|temel fiiller|
+tulo|geliş, gelir; tuleva|gelecek, gelen; tulevaisuus|gelecek; tulos|sonuç; lopputulos|sonuç; tulokas|yeni gelen; tervetuloa|hoş geldin
+#tavata|buluşmak, rastlamak|A1|toplum|
+tapaaminen|buluşma; tapahtua|olmak, gerçekleşmek; tapahtuma|olay, etkinlik; tapaus|olay, vaka; hätätapaus|acil vaka; tavoittaa|yetişmek, ulaşmak; tavoite|hedef; tavoitella|peşinde olmak
+#taitaa|bilmek, galiba|A2|genel|
+taito|beceri; taitava|becerikli, usta; taitavasti|ustaca; taide|sanat; taiteilija|sanatçı; taju|bilinç, kavrayış; tajuta|kavramak, farkına varmak; tajuton|bilinçsiz, baygın; huumorintaju|mizah anlayışı
+#pysyä|kalmak|A2|temel fiiller|
+pysyvä|kalıcı; pysyvästi|kalıcı olarak; pysähtyä|durmak; pysähdys|duraklama; pysäyttää|durdurmak; pysäkki|durak; pysäköidä|park etmek; bussipysäkki|otobüs durağı; pysäköinti|park etme
+#muistaa|hatırlamak|A1|temel fiiller|
+muisti|hafıza; muisto|anı, hatıra; muistuttaa|hatırlatmak; muistutus|hatırlatma; muistella|anmak, yâd etmek; muistio|not, tutanak; muistinmenetys|hafıza kaybı; muistikirja|not defteri; ikimuistoinen|unutulmaz
+#kuu|ay|A1|zaman|
+kuukausi|ay (takvim); täysikuu|dolunay; tammikuu|ocak|h; helmikuu|şubat|h; maaliskuu|mart|h; huhtikuu|nisan|h; toukokuu|mayıs|h; kesäkuu|haziran; heinäkuu|temmuz|h; elokuu|ağustos|h; syyskuu|eylül; lokakuu|ekim|h; marraskuu|kasım|h; joulukuu|aralık; kuutamo|ay ışığı
+#koko|bütün, boy|A1|genel|
+kokonainen|tam, bütün; kokonaisuus|bütünlük; kokoinen|boyunda, büyüklüğünde; koota|toplamak, bir araya getirmek; kokous|toplantı; kokoelma|koleksiyon; kokoontua|toplanmak; koostua|oluşmak
+#hätä|acil durum, sıkıntı|A2|sağlık|
+hätätilanne|acil durum; hätätapaus|acil vaka; hätäkeskus|acil çağrı merkezi; hätäillä|telaş etmek; nälänhätä|kıtlık; hätäinen|aceleci, telaşlı; hätäuloskäynti|acil çıkış
+#eri|farklı, ayrı|A1|sıfat|
+erilainen|farklı; erityinen|özel; erityisesti|özellikle; erikoinen|özel, sıra dışı; erillinen|ayrı; erittäin|çok, son derece|h
+#antaa|vermek|A1|temel fiiller|
+antaminen|verme; annos|porsiyon, doz; neuvonantaja|danışman; ilmiantaa|ihbar etmek; antautua|teslim olmak; anteeksianto|bağışlama; yliannostus|aşırı doz
+#turva|güvence, koruma|A2|toplum|
+turvallinen|güvenli; turvallisesti|güvenle; turvallisuus|güvenlik; turvata|güvence altına almak; turvavyö|emniyet kemeri; turvakamera|güvenlik kamerası; turvapaikka|sığınma; turvamies|koruma (kişi); turvaton|korunmasız
+#suunta|yön|A2|ulaşım|
+suunnitella|planlamak, tasarlamak; suunnitelma|plan; suunnittelija|tasarımcı, planlayıcı; suunnittelu|planlama; suunnata|yönelmek, yöneltmek; suunnaton|uçsuz bucaksız; yksisuuntainen|tek yönlü; ilmansuunta|ana yön (kuzey, güney vb.)
+#muoto|biçim, şekil|A2|genel|
+muodostaa|oluşturmak; muotoinen|biçiminde; muodollinen|resmî, biçimsel; muotokuva|portre; muodonmuutos|başkalaşım; muotoilu|tasarım; muotoilija|tasarımcı
+#liikkua|hareket etmek|A2|ulaşım|
+liike|hareket, dükkân; liikunta|spor, egzersiz; liikenne|trafik; liikuttaa|hareket ettirmek; liikemies|iş insanı (erkek); liikenneonnettomuus|trafik kazası; liikennevalo|trafik ışığı; liikkuva|hareketli; liikkumaton|hareketsiz
+#kuulla|duymak|A1|temel fiiller|
+kuulo|işitme; kuulua|duyulmak, ait olmak; kuuluisa|ünlü; kuuluisuus|ün, ünlü kişi; kuulostaa|kulağa gelmek; kuunnella|dinlemek; kuuntelija|dinleyici; kuulustella|sorgulamak; kuulokkeet|kulaklık
+#etsiä|aramak|A1|temel fiiller|
+etsivä|dedektif; etsintä|arama; yksityisetsivä|özel dedektif; etsintäkuulutus|arama ilanı; etsijä|arayan kişi
+#ääni|ses, oy|A1|dil|
+äänestää|oy vermek; äänestys|oylama; äänekäs|gürültülü; äänetön|sessiz; äänittää|ses kaydetmek; äänite|ses kaydı; äänimerkki|sesli sinyal; äänestäjä|seçmen
+#ystävä|arkadaş, dost|A1|toplum|
+ystävyys|dostluk; ystävällinen|nazik, dostça; ystävällisesti|nazikçe; ystävystyä|arkadaş olmak; tyttöystävä|kız arkadaş, sevgili; poikaystävä|erkek arkadaş, sevgili; ystävänpäivä|Sevgililer Günü
+#täysi|dolu, tam|A1|sıfat|
+täynnä|dolu; täyttää|doldurmak; täyttyä|dolmak; täyte|dolgu, iç; täydellinen|mükemmel, tam; täydellisesti|mükemmel biçimde; täydentää|tamamlamak; täysikuu|dolunay; täysi-ikäinen|reşit
+#tyttö|kız|A1|aile|tytär (kız evlat) ile akrabadır.
+tyttöystävä|kız arkadaş, sevgili; pikkutyttö|küçük kız; koulutyttö|kız öğrenci; tyttönen|küçük kız; tyttönimi|kızlık soyadı; tyttömäinen|kız gibi
+#tuoda|getirmek|A1|temel fiiller|
+tuottaa|üretmek; tuote|ürün; tuottaja|üretici, yapımcı; tuotanto|üretim; tuotto|kazanç, getiri; tuonti|ithalat; tuottelias|üretken; tuotemerkki|ürün markası
+#tapa|alışkanlık, yol|A2|toplum|
+tavallinen|sıradan, olağan; tavallisesti|genellikle; epätavallinen|alışılmadık; tavaton|olağanüstü|h; tavanomainen|alışılagelmiş; elämäntapa|yaşam tarzı; tapaturma|kaza|h
+#sota|savaş|A2|toplum|
+sotilas|asker; soturi|savaşçı; sotia|savaşmak; maailmansota|dünya savaşı; sisällissota|iç savaş; talvisota|Kış Savaşı (1939-40); sotasankari|savaş kahramanı; sodanjulistus|savaş ilanı
+#pari|çift|A1|sayılar|
+pariskunta|çift (eşler); aviopari|evli çift; työpari|iş için eşleşen ikili; pareittain|çiftler hâlinde; parisuhde|ilişki (romantik); parikymmentä|yirmi kadar; paristo|pil|h
+#paha|kötü|A1|sıfat|
+pahasti|kötü biçimde; pahuus|kötülük; pahentaa|kötüleştirmek; pahentua|kötüleşmek; paholainen|şeytan; pahis|kötü adam; pahamaineinen|kötü ünlü; pahoitella|üzgün olduğunu bildirmek; pahoinvointi|mide bulantısı
+#murtaa|kırmak, zorlamak|B1|genel|
+murto|soygun (zorla girme); murtua|kırılmak; murtuma|kırık (kemik); murtautua|zorla girmek; murtovaras|hırsız (eve giren); läpimurto|büyük atılım; murre|lehçe|h
+#lahja|hediye|A1|toplum|
+lahjakas|yetenekli; lahjakkuus|yetenek; lahjoittaa|bağışlamak; lahjoitus|bağış; lahjoa|rüşvet vermek; lahjus|rüşvet; joululahja|Noel hediyesi; syntymäpäivälahja|doğum günü hediyesi; häälahja|düğün hediyesi
+#kuolla|ölmek|A2|sağlık|
+kuolema|ölüm; kuollut|ölü; kuolematon|ölümsüz; kuolemattomuus|ölümsüzlük; kuolevainen|ölümlü; kuolemanrangaistus|ölüm cezası; kuolinsyy|ölüm nedeni; kuolleisuus|ölüm oranı
+#kulta|altın, canım|A2|doğa|
+kultainen|altın (sıfat); kullata|altınla kaplamak; kultakala|akvaryum balığı; kultakaivos|altın madeni; kultaseppä|kuyumcu; kullanmuru|bir tanem|h; kultamitali|altın madalya
+#kasvaa|büyümek|A2|doğa|
+kasvi|bitki; kasvu|büyüme; kasvattaa|yetiştirmek, büyütmek; kasvatus|yetiştirme, eğitim; kasvain|tümör; kasvissyöjä|vejetaryen; kasvis|sebze; kasvot|yüz (surat)|h; kasvihuone|sera
+#arvata|tahmin etmek|A2|genel|
+arvaus|tahmin; arvoitus|bilmece; arvio|değerlendirme, tahmin; arvioida|değerlendirmek; aliarvioida|küçümsemek; arvaamaton|öngörülemez; arvailla|tahminler yürütmek
+#vuosi|yıl|A1|zaman|
+vuosittain|her yıl; vuosittainen|yıllık; vuosisata|yüzyıl; vuosikymmen|on yıl; vuosituhat|bin yıl; vuosipäivä|yıl dönümü; uusivuosi|yılbaşı; vuodenaika|mevsim; valovuosi|ışık yılı; karkausvuosi|artık yıl|h
+#valmis|hazır|A1|sıfat|
+valmistaa|hazırlamak, üretmek; valmistautua|hazırlanmak; valmistua|mezun olmak, tamamlanmak; valmentaa|antrenman yaptırmak; valmentaja|antrenör; valmistaja|üretici firma; valmisruoka|hazır yemek
+#vaihe|evre, aşama|B1|zaman|
+vaihtaa|değiştirmek; vaihto|değişim; vaihtua|değişmek; vaihtoehto|seçenek; vaihtelu|değişiklik; vaihtoraha|para üstü; vaihteisto|vites kutusu; vaihdella|değişkenlik göstermek
+#toivoa|ummak, dilemek|A1|duygular|
+toivo|umut; toivoton|umutsuz; toivottavasti|umarım; toivottaa|dilemek; toivomus|dilek; toive|istek, dilek; epätoivo|umutsuzluk; epätoivoinen|umutsuz, çaresiz; toivottomasti|umutsuzca
+#suoja|koruma, sığınak|A2|toplum|
+suojella|korumak; suojelija|koruyucu; suojelu|koruma; suojelusenkeli|koruyucu melek; suojata|korumak, siper olmak; suojatie|yaya geçidi; suojaton|korunmasız; ympäristönsuojelu|çevre koruma; suojakypärä|kask
+#sata|yüz (100)|A1|sayılar|Fiil olan sataa (yağmak) ayrı bir kelimedir.
+kaksisataa|iki yüz; viisisataa|beş yüz; sadas|yüzüncü; satanen|yüzlük; vuosisata|yüzyıl; sataprosenttinen|yüzde yüz
+#rauha|barış, huzur|A2|toplum|
+rauhallinen|sakin, huzurlu; rauhallisesti|sakince; rauhoittua|sakinleşmek; rauhoittaa|sakinleştirmek; rauhaton|huzursuz; rauhanturvaaja|barış gücü askeri
+#piiri|çevre, daire|B1|toplum|
+piirtää|çizmek|h; piirros|çizim; piirustus|çizim, resim (ders); ystäväpiiri|arkadaş çevresi; piirittää|kuşatmak; virtapiiri|elektrik devresi
+#palkka|maaş|A2|iş|
+palkata|işe almak; palkita|ödüllendirmek; palkinto|ödül; palkkio|ödül, ücret; palkkapäivä|maaş günü; palkaton|ücretsiz (maaşsız); minimipalkka|asgari ücret; palkankorotus|maaş zammı
+#laskea|saymak, indirmek|A2|okul|
+lasku|fatura, iniş, hesap; laskin|hesap makinesi; laskelma|hesaplama; laskeutua|inmek; laskuvarjo|paraşüt; auringonlasku|gün batımı; laskettelu|kayak (yokuş aşağı)

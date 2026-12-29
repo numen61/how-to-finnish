@@ -1,0 +1,762 @@
+vuori|dağ
+kiekko|disk
+tee|çay
+kylmä|soğuk
+haju|koku
+parta|sakal
+kivennäinen|mineral
+pitävä|tutan
+putous|düşüş
+vuoro|sıra
+nousu|yükseliş
+pallo|top
+järistys|sarsıntı
+ulko-|dış
+hautaus|gömme
+tila|çiftlik, yer
+viljelijä|yetiştiren
+alainen|altındaki
+mainen|yere ait
+kirjailla|yazı yazmak, işlemek
+alle|altına
+tekijä|yapan
+paikka|yer
+kalu|araç
+kaveri|arkadaş
+yhteinen|ortak
+yhteis-|ortak
+syntymä|doğum
+ilta|akşam
+määrä|miktar
+vapaa|serbest
+taulu|tablo
+lisä-|ek
+hukka|kayıp
+vanha|eski
+valta-|ana
+etu-|ön
+rauta|demir
+särky|ağrı
+elo|yaşam
+mieli|zihin
+kuvitus|resimleme
+ilmeinen|belirgin
+avio|evlilik
+laki|yasa
+herra|bey
+liike|iş, ticaret
+nuori|genç
+palo|yangın
+puolinen|taraflı
+ystävä|arkadaş
+vahti|bekçi
+hoitaja|bakıcı
+pikku|küçük
+leikki|oyun
+puoli|yarım
+vuokra|kira
+veli|erkek kardeş
+sisko|kız kardeş
+sala|gizli
+arvo|değer
+lehti|yaprak, gazete
+puhuttaa|konuşturmak
+johtaja|yönetici
+numero|numara
+tunti|saat
+yli-|üst
+opisto|okul, enstitü
+luettaa|okutmak
+kausi|dönem
+oiko-|düz
+ansio|başarı, kazanç
+lista|liste
+halu|istek
+jälki-|sonraki
+roska|çöp
+pika-|hızlı
+valio|seçkin
+myrkytys|zehirlenme
+muste|mürekkep
+kulta|altın
+hai|köpek balığı
+sika|domuz
+jauhe|toz, öğütülmüş
+mureke|kıyma harcı
+voi|tereyağı
+paahto|kavurma
+paahdin|kızartıcı
+kaupunki|şehir
+oikeus|adalet, hak
+maja|kulübe
+poika|oğlan
+kerros|kat
+kylpy|banyo
+makuu|yatma
+olo|bulunma
+puku|giysi
+hotelli|otel
+vieras|misafir
+palvelu|hizmet
+ikävä|özlem
+rouva|hanım
+tekoinen|yapımı
+tehtävä|görev
+taka-|arka
+kello|zil, saat
+pää-|ana
+kassa|kasa
+pesu|yıkama
+pelti|sac
+posti|posta
+isku|darbe
+katkos|kesinti
+magneettinen|manyetik
+kuorma|yük
+linja|hat
+paketti|paket
+poliisi|polis
+hinaus|çekme
+avo-|açık
+talli|ahır, garaj
+onnettomuus|kaza
+kenttä|alan
+lippu|bilet
+yhtiö|şirket
+emäntä|ev sahibesi
+lupa|izin
+ajattaa|sürdürmek
+kortti|kart
+neuvo|araç, tavsiye
+asia|mesele
+polku|patika
+moottori|motor
+tuoli|sandalye
+pyörtää|döndürmek
+myrsky|fırtına
+laukku|çanta
+häät|düğün
+väli|ara
+matkailla|gezmek
+huuto|bağırış
+vaihto|değişim
+käynti|gitme, ziyaret
+tavara|eşya
+keskus|merkez
+juoma|içecek
+tasku|cep
+apu|yardım
+kuolema|ölüm
+tulo|geliş
+tullut|gelmiş
+epä-|(olumsuzluk)
+huolto|bakım
+kipu|ağrı
+uni|uyku
+yskä|öksürük
+vasta-|karşı
+eläin|hayvan
+lääkäri|doktor
+harja|fırça
+tahna|macun
+lanka|ip
+keiju|peri
+lasi|cam
+näkijä|gören
+silmätä|göz atmak
+koru|takı
+väki|halk, güç
+käytävä|koridor, geçit
+kohtaus|kriz, sahne
+vika|kusur
+hyvä|iyi
+yö|gece
+paine|basınç
+vuoto|sızıntı
+ryhmä|grup
+koe|sınav, deney
+näyte|örnek
+löyly|sauna buharı
+imijä|emen
+ukko|yaşlı adam
+ensi-|ilk
+alku|başlangıç
+sota|savaş
+kuu|ay
+loma|tatil
+mökki|kır evi
+ennuste|tahmin
+mylly|değirmen
+lasku|iniş
+kunta|topluluk
+voide|krem
+vuosi|yıl
+liikenne|trafik
+tikku|çubuk
+kuuma|sıcak
+ilo|neşe
+tulitus|ateş etme
+rosvo|haydut
+neito|genç kız
+pinta|yüzey
+voima|güç
+teko-|yapay
+sisä-|iç
+vartija|bekçi
+iki-|sonsuz, çok eski
+tarha|bahçe
+seppä|usta, demirci
+villa|yün
+joulu|Noel
+omena|elma
+huvi|eğlence
+ruukku|saksı
+rata|yol, ray
+pesä|yuva
+muutto|göç, taşınma
+itä|doğu
+henkilö|kişi
+tuntija|bilen
+elin-|yaşam
+tarvike|malzeme
+puolus|savunma tarafı
+toinen|diğeri, ikinci
+hyötää|yarar sağlamak
+vointi|hâl, sağlık
+suur-|büyük
+huolia|umursamak
+tarkata|dikkat etmek
+tunto|his
+kiinto-|sabit, bağlı
+mieltyä|beğenmek
+vasten|karşı
+osa|parça
+pitäjä|tutan
+onnistaa|şans getirmek
+Pekka|Pekka (erkek adı)
+ilmi|açık, belli
+kymmenen|on
+kielinen|dilli
+ylimäärä|fazlalık
+himo|tutku
+ketju|zincir
+yhteen|bir araya
+uhka|tehdit
+video|video
+parkki|park
+kaato|dökme
+järjestellä|düzenlemek
+lempi|sevgi
+esi-|ön
+ylä-|üst
+keski-|orta
+virkailla|görev yapmak
+tulevainen|gelecekteki
+taiteilla|sanat yapmak
+huumori|mizah
+pysähtää|durmak
+tammi|öz, orta
+helmi|inci
+maalis-|toprak
+huhta|yakılarak açılan tarla
+touko|ekim (tarla işi)
+heinä|ot, saman
+syys-|güz
+loka|çamur
+marras|ölü
+uloskäynti|çıkış
+antaja|veren
+anteeksi|affedersiniz
+anto|verme
+yliannostaa|aşırı doz vermek
+vyö|kemer
+kamera|kamera
+suunnittaa|yön vermek
+muutos|değişim
+muotoilla|biçimlendirmek
+kuulustaa|soruşturmak
+kuulutus|duyuru
+ystävykset|arkadaşlar
+turma|yıkım
+sisällinen|içteki
+sankari|kahraman
+julistus|ilan
+suhde|ilişki
+kymmen|on
+pahoittaa|incitmek
+läpi|içinden, geçerek
+rangaistus|ceza
+muru|kırıntı
+mitali|madalya
+ali-|alt
+tuhat|bin
+karkaus|kaçış
+vaihde|vites
+ehto|koşul
+kypärä|kask
+suojelus|koruma
+enkeli|melek
+prosentti|yüzde
+turvaaja|koruyan
+piirustaa|çizmek
+virta|akım
+minimi|asgari
+lasketella|yokuş aşağı kaymak
+varjo|gölge
+eroavainen|farklı
+pyhä|kutsal, tatil
+perustus|temel
+vastainen|karşıt
+kyse|söz konusu mesele
+perjantai|cuma
+kerho|kulüp
+paita|gömlek
+koitto|doğuş
+takki|ceket
+ranne|bilek
+päällikkö|şef
+hovi|saray
+mittari|ölçer
+korota|yükselmek
+hyppy|atlama
+kontakti|temas
+jäljentää|kopyalamak
+aines|malzeme
+raaka|ham
+vaihdunta|değişim
+huumaus|uyuşturma
+pätö|(eski kelime)
+uusiutua|yenilenmek
+vanhentua|eskimek
+polvi|kuşak, diz
+julki|açıkta
+ristetä|kesişmek
+riita|kavga
+risteillä|gemiyle gezmek
+ristisana|çapraz kelime
+liivi|yelek
+kehä|çember
+työmaa|iş alanı, şantiye
+allas|havuz, lavabo
+astia|kap
+kori|sepet
+kokkeli|çırpma
+kana|tavuk
+pääsiäinen|Paskalya
+koiso|(bitki adı)
+aisti|duyu
+laitto|hazırlama
+kuuntelu|dinleme
+kohta|nokta
+koura|avuç
+ääninen|sesli
+levy|levha, plak
+kovettaa|sertleştirmek
+perus-|temel
+kiusaaminen|sataşma
+välinen|arasındaki
+edustaja|temsilci
+perinne|gelenek
+kaivin|kazıcı
+virvoitus|serinletme
+alkoholi|alkol
+pilaaja|bozan
+susi|kurt
+vaikutus|etki
+sopimus|sözleşme
+teksti|metin
+tuoja|getiren
+viekoittaa|kandırmak
+velkoa|alacak istemek
+valikoida|seçmek
+kihlat|nişan
+vihkiä|nikâh kıymak
+lohkare|kaya parçası
+vaalea|açık (renk)
+tumma|koyu
+huuli|dudak
+juuri|kök
+tuho|yıkım
+uuni|fırın
+jäsen|üye
+sukka|çorap
+rastas|ardıç kuşu
+luotto|kredi
+osoitus|gösterme
+keihäs|mızrak
+liitto|birlik
+vaimo|kadın eş
+asuin-|oturma
+perä|arka, köken
+voitaa|yağlamak
+maapähkinä|yer fıstığı
+sula|erimiş
+veljes|erkek kardeş
+ranka|omurga
+reppu|sırt çantası
+ydin|çekirdek, ilik
+vamma|yara
+hälytys|alarm
+varoitin|uyarıcı
+pidetä|uzamak
+malli|model
+retki|gezi
+oleskelu|kalma, ikamet
+luokittaa|sınıflamak
+toveri|arkadaş
+huippu|zirve
+aikakausi|çağ
+vaahtera|akçaağaç
+suurennus|büyütme
+ainut|tek
+laatuinen|nitelikte
+huono|kötü
+valvonta|denetim
+internet|internet
+kaupungistaa|kentleştirmek
+kävely|yürüyüş
+riippua|asılı olmak
+lähi-|yakın
+purje|yelken
+avaruus|uzay
+rahti|yük
+soutu|kürek
+sukellus|dalış
+kumi|lastik
+kuski|şoför
+mini-|mini
+metro|metro
+radio|radyo
+pääsy|giriş
+tanko|direk
+asuttaa|yerleştirmek
+tuki|destek
+herne|bezelye
+paistin|kızartma
+pannu|tava
+paiste|parıltı
+muusi|püre
+salaatti|salata
+lastu|yonga, cips
+Ranska|Fransa
+piirakka|turta
+granaatti|lal taşı, bomba
+puuro|lapa
+pensas|çalı
+myrkky|zehir
+appelsiini|portakal
+mehustaa|suyunu sıkmak
+kurkku|salatalık, boğaz
+tomu|toz
+makeutus|tatlandırma
+rypäle|üzüm tanesi
+kellari|mahzen
+kuohu|köpük
+lakko|grev
+liina|örtü
+sohva|kanepe
+tennis|tenis
+keinu|salıncak
+lauta|tahta
+lamppu|lamba
+savu|duman
+vihta|sauna demeti
+halli|salon, hal
+housut|pantolon
+kenkiä|ayakkabı giydirmek
+olki|saman
+kuivaaja|kurutucu
+väri|renk
+lakka|cila
+sumute|sprey
+haava|yara
+tanssi|dans
+ranko|iskelet
+reisi|uyluk
+norsu|fil
+arkku|sandık
+todistus|belge
+latu|kayak izi
+maasto|arazi
+kehto|beşik
+puhallin|üfleyici
+kyky|yetenek
+öljy|yağ
+pentu|yavru
+koppi|kulübe
+villi|yabani
+kilpa|yarış
+ravi|tırıs
+nalle|oyuncak ayı
+rääkkäys|eziyet
+jalo|soylu
+hauta|mezar
+hiili|kömür
+laatikko|kutu
+linna|kale
+viiva|çizgi
+autio|ıssız
+jono|sıra
+kiipeily|tırmanış
+laakso|vadi
+varsi|sap, boy
+lohi|somon
+kaari|yay
+kuuro|sağanak
+rankka|şiddetli
+piirtäjä|çizen
+ukkonen|gök gürültüsü
+kappale|parça
+rock|rock
+sipuli|soğan
+ruohonjuuri|çim kökü
+vilja|tahıl
+riisi|pirinç
+sisäänpääsy|giriş
+lappu|etiket, kâğıt parçası
+hinnoittaa|fiyat biçmek
+halpalento|ucuz uçuş
+automaatti|otomat
+ryöstö|soygun
+possu|domuzcuk
+energia|enerji
+hakeminen|alma, başvurma
+työkyvyttömyys|iş göremezlik
+palsta|sütun
+selitellä|bahaneler bulmak
+kauhu|dehşet
+museo|müze
+sävel|ezgi
+tieteillä|bilimle uğraşmak
+kanta|taban
+ryhmittää|gruplamak
+kohde|hedef
+tiedotus|bilgilendirme
+joukkotuho|kitle imhası
+kumous|devirme
+päämies|baş, lider
+ehdokas|aday
+valtiovarat|devlet malları
+kampanja|kampanya
+kunnallinen|belediyeye ait
+tuomio|yargı, hüküm
+musiikki|müzik
+pukki|teke
+aatto|arife
+torttu|turta
+sali|salon
+vieraanvara|konuk ağırlama imkânı
+naapurukset|komşular
+kauno|güzel
+kirjallisuus|edebiyat
+oppiminen|öğrenme
+ehkäisy|önleme
+testi|test
+aste|derece
+rumpu|tambur, davul
+pimentyä|kararmak
+sivistys|kültür
+kuri|disiplin
+valittelu|üzüntü bildirme
+kuoppa|çukur
+pilkku|benek, virgül
+aloitella|yavaş yavaş başlamak
+seisahtaa|durmak
+pussi|torba
+Matti|Matti (erkek adı)
+ymmärtävä|anlayan
+leikkuu|kesim
+yhdistelmä|birleşim
+kopio|kopya
+itsenäistää|bağımsızlaştırmak
+hämähäkki|örümcek
+kalvo|zar
+verkostoida|ağa bağlamak
+pääte|uç birim
+säästäjä|koruyan
+televisio|televizyon
+esirippu|sahne perdesi
+kieltäytyjä|reddeden
+sarja|dizi
+pantti|rehin
+elinkautinen|ömür boyu
+identiteetti|kimlik
+mielle|tasarım, fikir
+putki|boru
+leiri|kamp
+veitsi|bıçak
+saha|testere
+vessa|tuvalet
+kääre|sargı
+nyky-|şimdiki
+alus-|alt
+tyyli|stil
+lemmikki|sevilen, gözde
+kummitus|hayalet
+pilkko|zifiri
+pullo|şişe
+osallistaa|dahil etmek
+sovitus|deneme (kıyafet)
+luottava|güvenen
+romahdus|çöküş
+laiskottaa|tembellik vermek
+vastaanotto|kabul, resepsiyon
+siviili|sivil
+jumala|tanrı
+yksikkö|birim
+kaava|formül, plan
+kelpoinen|uygun, geçerli
+teatteri|tiyatro
+lotto|loto
+piste|nokta, puan
+tarkastus|kontrol
+peili|ayna
+yhtymä|birleşim
+vieroitus|bırakma (alışkanlık)
+hinku|boğmaca
+keino|yol, yöntem
+tuhka|kül
+vihuri|ani rüzgâr
+influenssa|grip
+e-|elektronik
+asiamies|vekil, temsilci
+kehitysvamma|zihinsel engel
+liikuntavamma|bedensel engel
+maha|mide
+haavoittuva|yaralanabilir
+lounas|öğle yemeği
+pilleri|hap
+ennalta|önceden
+nivel|eklem
+massa|kütle
+suojain|koruyucu
+jumppa|jimnastik
+etä-|uzak
+kutsu|davet
+pätevöidä|yetkin kılmak
+askel|adım
+vähennys|indirim, azaltma
+sidonnainen|bağlı
+jättö|bırakma
+bio|biyolojik
+muovi|plastik
+niitty|çayır
+napa|kutup
+peluri|kumarbaz
+pommi|bomba
+lajittaa|ayırmak
+moni|birçok
+ilmastoida|klima ile havalandırmak
+manner|kıta
+katastrofi|felaket
+potku|tekme
+seutu|bölge
+markkinat|piyasa
+teollistaa|sanayileştirmek
+toimeentulo|geçim
+työttömyys|işsizlik
+kotihoito|evde bakım
+uppo-|tamamen
+vitamiini|vitamin
+lukutaito|okuryazarlık
+multi-|çoklu
+perustava|temel oluşturan
+keskeinen|merkezi
+huume|uyuşturucu
+reuna|kenar
+myönnyttää|ikna etmek
+myöntyvä|razı olan
+tupakointi|sigara içme
+lähestyminen|yaklaşma
+suvaitseva|hoş gören
+estellä|engellemeye çalışmak
+ratsastus|ata binme
+kurssi|kurs
+rokki|rok
+pop|pop
+eristynyt|yalıtılmış
+haltija|sahip
+kansleri|şansölye
+kuukautiset|regl
+riippuva|bağlı, asılı
+matto|halı
+melu|gürültü
+vähimmäinen|en az
+pitämätön|tutmayan
+suhteellisuus|görelilik
+teoria|kuram
+kohtuus|ölçülülük
+kohti|doğru
+koho-|kabarık
+kaksin|iki kişi
+härkä|boğa
+terrori|terör
+puolustuskyky|savunma gücü
+persoonallisuus|kişilik
+haastattaa|konuşturmak
+säilöntä|konserveleme
+lokero|bölme, dolap
+romaani|roman
+harrastella|amatörce uğraşmak
+hiilidioksidi|karbondioksit
+riitto|yeterlilik
+kuolo|ölüm
+asetella|düzenlemek
+ennakko|ön
+harha|yanılsama
+hirmu|korkunç
+näytös|gösteri
+katko|kesinti
+shokki|şok
+populaari|popüler
+etuus|yardım hakkı
+sosiaalistaa|sosyalleştirmek
+oppositio|muhalefet
+riski|risk
+siitepöly|polen
+hormoni|hormon
+kiintiö|kota
+tottelemattomuus|itaatsizlik
+kaksois-|çift
+lähisuhde|yakın ilişki
+ryöstellä|yağmalamak
+sisällys|içerik
+pakkanen|don, ayaz
+luonnostaa|taslak çizmek
+seikkailunhalu|macera isteği
+tärähdys|sarsıntı
+infarkti|enfarktüs
+halvaus|felç
+riihi|harman yeri
+aistin|duyu organı
+kasvillinen|bitkili
+rikka|çöp, kırıntı
+hyönteinen|böcek
+rotta|sıçan
+häkä|karbonmonoksit
+oliivi|zeytin
+rypsi|kanola
+öljynporaus|petrol sondajı
+lautta|platform, sal
+liesi|ocak
+poljin|pedal
+kyynel|gözyaşı
+naamari|maske
+erottelu|ayırma
+rotuinen|ırktan, cinsten
+paljastin|açığa çıkaran alet
+nano-|nano
+seka-|karışık
+kiista|anlaşmazlık
+kiistaton|tartışmasız
+kärsivä|acı çeken
+jännittyä|gerilmek
+harrastunut|ilgili, meraklı
+oleva|olan
+viittomakieli|işaret dili
+lomake|form
+luultava|muhtemel
+kiusoittaa|kızdırmak
+pähkinä|fındık, kuruyemiş
+psyko-|ruhsal
+fysio-|bedensel

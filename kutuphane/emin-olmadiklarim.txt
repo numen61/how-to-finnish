@@ -1,0 +1,31 @@
+kelime|turkce|neden
+vuokratyö|kiralık işçilik (aracı firma üzerinden)|Finlandiya'ya özgü çalışma biçimi, Türkçede yerleşik karşılığından emin değilim
+isonen|grup lideri (gençlik kampında)|kilisenin gençlik kampındaki yaşça büyük gönüllü, Türkçede tek kelimelik karşılığı yok
+neuvola|anne ve bebek sağlık merkezi|Finlandiya'ya özgü kurum, Türkiye'deki aile sağlığı merkezine yakın
+lääkäriasema|özel klinik|özel de olabilir belediyenin de olabilir, "özel klinik" dar kalabilir
+terveysasema|sağlık ocağı|"sağlık ocağı" eski bir ad, "aile sağlığı merkezi" daha güncel olabilir
+terveyskeskus|sağlık ocağı|"sağlık ocağı" eski bir ad, "aile sağlığı merkezi" daha güncel olabilir
+terveydenhoitaja|halk sağlığı hemşiresi|Finlandiya'ya özgü meslek, "halk sağlığı hemşiresi" yaklaşık karşılık
+kirkkoherra|başpapaz|kilise görevi, "başpapaz" yaklaşık karşılık
+virkavalta|resmî makam|hem makamlar hem polis anlamında kullanılıyor
+ruohonjuuritaso|halk tabanı|mecaz: tabandaki insanlar, yerel düzey
+siirtolohkare|buzul kayası|jeoloji terimi, "sürüklenmiş kaya" da olabilir
+kansalaisopisto|halk eğitim merkezi|"halk eğitim merkezi" yaklaşık karşılık
+ammattikorkeakoulu|uygulamalı bilimler üniversitesi|"uygulamalı bilimler üniversitesi" mi "meslek yüksekokulu" mu daha anlaşılır, emin değilim
+perustutkinto|temel yeterlik diploması|okul türüne göre meslek diploması ya da lisans olabilir
+käskynhaltija|genel vali|tarihî bir makam, Türkçe karşılığı yaklaşık
+suljin|obtüratör (fotoğraf makinesi), kapak|günlük dilde "deklanşör" de deniyor
+hätäpoistuminen|acil tahliye, acil çıkış|"acil çıkış" mı "acil tahliye" mi, bağlama göre değişiyor
+maksuhäiriö|ödeme güçlüğü kaydı|borcunu ödemeyenlere düşülen kayıt, Türkçede yerleşik karşılığından emin değilim
+kotouttaa|uyum sağlatmak|göçmenlerle ilgili resmî terim, "entegre etmek" de olabilir
+kotoutua|yeni ülkeye uyum sağlamak|göçmenlerle ilgili resmî terim, "entegre olmak" da olabilir
+opintosuoritus|ders başarısı (kredi)|"ders kredisi" mi "tamamlanan ders" mi, emin değilim
+arkipyhä|hafta içine denk gelen tatil|hafta içine denk gelen resmî ya da dinî tatil
+peruskoulu|ilköğretim okulu|dokuz yıllık zorunlu okul, "ilköğretim" yaklaşık karşılık
+yläaste|ortaokul (eski)|7-9. sınıflar, bugün yläkoulu deniyor
+ala-aste|ilkokul (eski)|1-6. sınıflar, bugün alakoulu deniyor
+hallituspuolue|iktidar partisi|koalisyonda birden çok parti olabilir, "hükûmet partisi" de olabilir
+luottamusmies|sendika temsilcisi|"iş yeri sendika temsilcisi" daha tam olabilir
+niskoitella|dikbaşlılık etmek|"dikbaşlılık etmek" biraz eski bir söyleyiş
+yleissivistys|genel kültür|"genel kültür" yaklaşık karşılık
+välikausi|mevsim arası|kış ile yaz arası giysi dönemi de kastedilir

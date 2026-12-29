@@ -1,0 +1,270 @@
+#keskittää|toplamak, odaklamak|B1|iş|
+keskittyä|odaklanmak, yoğunlaşmak; keskittyminen|odaklanma, konsantrasyon; keskitys|orta (futbolda)|?; keskittymiskyky|odaklanma yeteneği; keskitysleiri|toplama kampı; keskittynyt|odaklanmış
+#kiistää|inkâr etmek|B1|dil|
+kiistellä|tartışmak; kiistämätön|inkâr edilemez; kiistatta|tartışmasız; kiistattomasti|tartışmasız biçimde; kiistely|tartışma
+#liittää|eklemek, bağlamak|B1|genel|
+liitto|birlik, ittifak; liittyä|katılmak, ilgili olmak; liittyminen|katılma; liite|ek (belge, e-posta); liittolainen|müttefik; ammattiliitto|sendika; avioliitto|evlilik; avoliitto|birlikte yaşama (nikâhsız); liittovaltio|federal devlet; liitos|ek yeri, bağlantı; liittokansleri|federal şansölye; liittohallitus|federal hükümet, birlik yönetimi; sähköpostiliite|e-posta eki
+#sitoa|bağlamak|B1|genel|
+side|bandaj, bağ; sidos|bağ; sitova|bağlayıcı; sitoutua|taahhüt etmek, kendini adamak; sitoutuminen|bağlılık, taahhüt; sitoumus|taahhüt; kuukautisside|hijyenik ped; ystävyysside|dostluk bağı
+#riippua|asılı olmak; bağlı olmak|B1|genel|
+riippuvainen|bağımlı; riippuvuus|bağımlılık; riippumaton|bağımsız; riippumatta|-e bakmaksızın; riippumatto|hamak; peliriippuvuus|kumar bağımlılığı, oyun bağımlılığı; huumeriippuvuus|uyuşturucu bağımlılığı; riippulukko|asma kilit; riippumattomuus|bağımsızlık; riipus|kolye ucu; riippusilta|asma köprü
+#hyöty|fayda|B1|genel|
+hyödyllinen|faydalı; hyödytön|faydasız; hyötyä|faydalanmak; hyödyntää|yararlanmak, değerlendirmek; hyödyttää|fayda sağlamak; hyödyllisyys|yararlılık; hyötyliikunta|günlük işlerle yapılan hareket; hyödyntäminen|yararlanma
+#haitta|zarar, sakınca|B1|genel|
+haitallinen|zararlı; haitata|engel olmak, rahatsız etmek; haittaohjelma|kötü amaçlı yazılım; haittavaikutus|yan etki; haitata|rahatsız etmek; ympäristöhaitta|çevresel zarar; meluhaitta|gürültü rahatsızlığı; haitallisuus|zararlılık
+#pyrkiä|çabalamak, amaçlamak|B1|iş|
+pyrkimys|çaba, amaç; pyrkiminen|çabalama
+#pyytää|rica etmek, istemek|A2|dil|
+pyyntö|rica, istek; anteeksipyyntö|özür; pyytäminen|rica etme; apupyyntö|yardım isteği; tarjouspyyntö|teklif isteği
+#vaatia|talep etmek, gerektirmek|B1|dil|
+vaatimus|talep, gereklilik; vaativa|talepkâr, zorlu; vaatimaton|mütevazı|h; vaatimattomuus|alçakgönüllülük; palkkavaatimus|ücret talebi; korvausvaatimus|tazminat talebi; vaativuus|zorluk derecesi; vähimmäisvaatimus|asgari gereklilik
+#kärsiä|acı çekmek, katlanmak|B1|duygular|
+kärsimys|acı, ıstırap; kärsivällinen|sabırlı; kärsivällisyys|sabır; kärsimätön|sabırsız; kärsimättömyys|sabırsızlık; kärsivällisesti|sabırla; kärsimättömästi|sabırsızca
+#väli|ara, aralık|A2|genel|
+välissä|arasında; välittää|iletmek, umursamak; välittäjä|aracı; välinpitämätön|umursamaz; välitunti|teneffüs; välipala|ara öğün; väline|araç, gereç; välitön|dolaysız, içten; välittömästi|derhal; välillinen|dolaylı; väliaikainen|geçici; väliaikaisesti|geçici olarak; välitys|aracılık; välimatka|mesafe; välimerkki|noktalama işareti; välilasku|aktarma inişi; väliviiva|tire; työväline|iş aleti; viestintäväline|iletişim aracı; kulkuväline|ulaşım aracı; välikausi|mevsim arası; välikohtaus|olay, hadise
+#suhde|ilişki, oran|B1|duygular|
+parisuhde|ilişki (çift); ihmissuhde|insan ilişkisi; suhteellinen|göreli, orantılı; suhteellisen|nispeten; suhtautua|(bir tutumla) yaklaşmak|?; suhtautuminen|yaklaşım, tutum; suhteeton|orantısız; olosuhde|koşul, şart; asiakassuhde|müşteri ilişkisi; työsuhde|iş ilişkisi; rakkaussuhde|aşk ilişkisi; mittasuhde|oran, orantı; suhteellisuusteoria|görelilik kuramı; suhteuttaa|oranlamak; suhdetoiminta|halkla ilişkiler
+#kohta|nokta, yer; birazdan|A2|genel|
+kohdata|karşılaşmak; kohtaaminen|karşılaşma; kohtaus|sahne, nöbet; kohde|hedef; kohdistaa|yöneltmek; kohtalo|kader; kohtalainen|orta derecede; matkakohde|seyahat noktası; kohtuullinen|makul; kohtuuton|makul olmayan, aşırı; kohtisuora|dik; kohdistua|yönelmek; sairauskohtaus|hastalık nöbeti; käännekohta|dönüm noktası; kohokohta|en önemli an; ajankohta|zaman, tarih; ajankohtainen|güncel; lähtökohta|çıkış noktası
+#taistella|savaşmak, mücadele etmek|B1|toplum|
+taistelu|savaş, mücadele; taistelija|savaşçı; kaksintaistelu|düello; härkätaistelu|boğa güreşi; taistelukenttä|savaş alanı; taisteluhenki|mücadele ruhu
+#räjähtää|patlamak|B1|toplum|
+räjähdys|patlama; räjäyttää|patlatmak; räjähde|patlayıcı; räjähtävä|patlayıcı (sıfat); räjähdysaine|patlayıcı madde; räjäytys|patlatma; räjähdysmäinen|patlama gibi, çok hızlı
+#hyökätä|saldırmak|B1|toplum|
+hyökkäys|saldırı; hyökkääjä|saldırgan, forvet; hyökkäävä|saldırgan (sıfat); terrorihyökkäys|terör saldırısı; hyökkäyssota|saldırı savaşı; vastahyökkäys|karşı saldırı; ilmahyökkäys|hava saldırısı
+#puolustaa|savunmak|B1|toplum|
+puolustus|savunma; puolustaja|savunucu, defans oyuncusu; puolustautua|kendini savunmak; puolustusvoimat|silahlı kuvvetler; itsepuolustus|öz savunma; puolustusministeri|savunma bakanı; puolustusasianajaja|savunma avukatı; puolustuskyvytön|savunmasız
+#loukata|incitmek, hakaret etmek|B1|duygular|
+loukkaus|hakaret; loukkaava|kırıcı; loukkaantua|yaralanmak, alınmak; loukkaantunut|yaralı, kırgın; loukkaantuminen|yaralanma, alınma; loukkaantumaton|yaralanmamış|?
+#häiritä|rahatsız etmek|B1|genel|
+häiriö|bozukluk, rahatsızlık; häirintä|taciz; häiritsevä|rahatsız edici; unihäiriö|uyku bozukluğu; syömishäiriö|yeme bozukluğu; häiriintyä|rahatsız olmak, bozulmak; liikennehäiriö|trafik aksaması; mielenterveyshäiriö|ruhsal bozukluk; häiriötekijä|rahatsız edici etken; persoonallisuushäiriö|kişilik bozukluğu; häiriötön|kesintisiz, sorunsuz
+#haastaa|meydan okumak|B1|genel|
+haaste|zorluk, meydan okuma; haasteellinen|zorlayıcı; haastava|zorlu; haastatella|röportaj yapmak; haastattelu|röportaj, mülakat; haastattelija|görüşmeyi yapan; työhaastattelu|iş görüşmesi; haastaja|meydan okuyan, rakip; haastateltava|röportaj yapılan kişi
+#noutaa|gidip almak|B1|alışveriş|
+nouto|teslim alma; noutaja|teslim alan kişi; noudattaa|uymak (kurala); noudattaminen|uyma (kurala); noutoruoka|paket yemek
+#säilyä|korunmak, bozulmadan kalmak|B1|yemek|
+säilyttää|saklamak, korumak; säilyke|konserve; säilytys|saklama; säilö|depo, kap; säilöä|konserve yapmak; säilytyslokero|emanet dolabı; säilöntäaine|koruyucu madde; tavarasäilytys|bagaj emaneti; säilyttäminen|saklama
+#jännittää|gerilmek, heyecanlanmak|B1|duygular|
+jännitys|gerilim, heyecan; jännittävä|heyecanlı; jännite|gerilim, voltaj; jännittynyt|gergin; jännityselokuva|gerilim filmi; jännitysromaani|gerilim romanı
+#masentaa|moralini bozmak|B1|sağlık|
+masennus|depresyon; masentua|bunalıma girmek; masentunut|depresif, çökkün; masentava|iç karartıcı; masennuslääke|antidepresan; synnytysmasennus|doğum sonrası depresyonu; masentuneisuus|çökkünlük
+#ärsyttää|sinir etmek, tahriş etmek|B1|duygular|
+ärsyttävä|sinir bozucu; ärsyyntyä|sinirlenmek; ärsyke|uyaran; ärsytys|tahriş; ärsyttäminen|sinir etme; ärsyyntynyt|sinirlenmiş
+#kade|kıskanç|B1|duygular|
+kateus|kıskançlık; kateellinen|kıskanç; kadehtia|kıskanmak, imrenmek; kadehdittava|imrenilecek; kateellisuus|kıskançlık
+#nauttia|keyif almak|B1|duygular|
+nautinto|zevk, keyif; nautittava|keyifli; nautinnollinen|zevkli; nautiskella|keyfini çıkarmak; nautiskelija|keyfine düşkün; nautiskelu|keyif sürme
+#harras|içten, dindar|B1|hobi|
+harrastaa|(hobi olarak) uğraşmak; harrastus|hobi; harrastaja|hobici, meraklı; liikuntaharrastus|spor hobisi; harrastelija|amatör; harrastuneisuus|ilgi, merak
+#puuttua|eksik olmak; müdahale etmek|B1|genel|
+puute|eksiklik; puutteellinen|eksik; puuttuva|eksik olan; puuttuminen|müdahale, eksiklik; puutos|eksiklik (tıp); unenpuute|uykusuzluk; ravinnonpuute|besin yetersizliği; ajanpuute|zaman darlığı; puutostauti|eksiklik hastalığı; vitamiinipuutos|vitamin eksikliği|?
+#levitä|yayılmak|B1|genel|
+levittää|yaymak, sürmek; leviäminen|yayılma; levitys|yayma, dağıtım; levittäytyä|yayılmak; levite|sürülebilir gıda; levittäminen|yayma; levikki|tiraj
+#luoda|yaratmak|B1|sanat|
+luova|yaratıcı; luovuus|yaratıcılık; luominen|yaratma; luoja|yaratan; luomus|eser, yaratım; luomakunta|yaratılmışlar, evren; luomiskertomus|yaratılış öyküsü
+#luopua|vazgeçmek|B1|genel|
+luovuttaa|teslim etmek, pes etmek; luovutus|teslim, devir; luopuminen|vazgeçme; luovuttaja|bağışçı; verenluovutus|kan bağışı; luovuttamaton|devredilemez; elinluovuttaja|organ bağışçısı; luovuttaminen|teslim etme; verenluovuttaja|kan bağışçısı; luovutussopimus|devir sözleşmesi|?
+#pois|uzağa, dışarı|A1|genel|
+poistaa|kaldırmak, silmek; poistua|ayrılmak, çıkmak; poistuminen|çıkma, ayrılma; poistaminen|silme, kaldırma; poissa|yok, bulunmayan; poissaolo|devamsızlık; poisto|kaldırma, silme; poistumistie|kaçış yolu; hätäpoistuminen|acil çıkış; sairauspoissaolo|hastalık izni; poissaoleva|dalgın, orada olmayan
+#poiketa|sapmak, uğramak|B1|genel|
+poikkeus|istisna; poikkeuksellinen|istisnai; poikkeuksellisesti|istisna olarak; poikkeustila|olağanüstü hal; poikkeava|farklı, sapan; poikkeama|sapma
+#purkaa|sökmek, boşaltmak, yıkmak|B1|genel|
+purkaminen|sökme, yıkma; purkautua|patlamak (yanardağ), boşalmak; purkaus|püskürme, patlama; purku|yıkım, boşaltma; tulivuorenpurkaus|yanardağ patlaması; purkutyö|yıkım işi
+#päästä|ulaşmak, girebilmek, kurtulmak|A2|genel|
+päästää|bırakmak, salmak; pääsy|giriş, erişim; pääsylippu|giriş bileti; pääsymaksu|giriş ücreti; päästö|salım, emisyon; päästötön|emisyonsuz; hiilidioksidipäästö|karbondioksit salımı; pääsykoe|giriş sınavı; pääseminen|ulaşma, girebilme; päästökauppa|emisyon ticareti; kasvihuonekaasupäästö|sera gazı salımı; pääsyvaatimus|giriş koşulu
+#sekoittaa|karıştırmak|B1|yemek|
+sekoitus|karışım; sekoittua|karışmak; sekoittaminen|karıştırma; sekoitin|karıştırıcı; tehosekoitin|blender
+#sekaantua|karışmak, bulaşmak|B1|genel|
+sekaannus|karışıklık; sekaantuminen|karışma, müdahale
+#sekava|karmaşık, anlaşılmaz|B1|genel|
+sekavuus|karmaşa, bilinç bulanıklığı; sekavasti|karmakarışık biçimde
+#torjua|savuşturmak, önlemek|B1|toplum|
+torjunta|savunma, mücadele; torjuminen|önleme; torjuva|reddedici; torjunta-aine|tarım ilacı; rikostorjunta|suçla mücadele; tuholaistorjunta|haşereyle mücadele
+#uupua|bitkin düşmek|B1|sağlık|
+uupumus|bitkinlik, tükenmişlik; uupunut|bitkin; työuupumus|mesleki tükenmişlik; uuvuttaa|bitkin düşürmek; uuvuttava|bitkin düşürücü; uupuminen|bitkin düşme
+#vahinko|zarar, kaza|B1|genel|
+vahingoittaa|zarar vermek; vahingossa|yanlışlıkla, kazara; vahingollinen|zararlı; vahingonkorvaus|tazminat; vahingoittua|zarar görmek; vahingoittunut|hasarlı; vahingoittumaton|zarar görmemiş; vahingonilo|başkasının zararına sevinme; vesivahinko|su hasarı; vahingoniloinen|başkasının zararına sevinen; vahinkoeläin|zararlı hayvan
+#tulkki|tercüman (sözlü)|B1|dil|
+tulkita|yorumlamak; tulkinta|yorum; tulkata|sözlü çeviri yapmak; tulkkaus|sözlü çeviri; viittomakielentulkki|işaret dili tercümanı; tulkitsija|yorumlayan; tulkinnanvarainen|yoruma açık
+#ilmi|açığa, ortaya|B1|dil|
+ilmetä|ortaya çıkmak, belirmek; ilmaus|deyiş, ifade; ilmestyä|görünmek, yayımlanmak; ilmiö|olgu, fenomen; ilmentää|yansıtmak, ifade etmek; ilmestyminen|yayımlanma, belirme; ilmianto|ihbar; ilmiantaa|ihbar etmek; luonnonilmiö|doğa olayı
+#ilmoittaa|bildirmek|B1|dil|
+ilmoitus|ilan, bildirim; ilmoittautua|kayıt olmak; ilmoittautuminen|kayıt; ilmoitustaulu|ilan panosu; ilmoittautumislomake|kayıt formu; rikosilmoitus|suç duyurusu; muuttoilmoitus|taşınma bildirimi; työpaikkailmoitus|iş ilanı
+#ilmaista|ifade etmek|B1|dil|
+ilmaisu|ifade; ilmaisin|gösterge, dedektör
+#ilme|yüz ifadesi|B1|vücut|
+ilmeinen|aşikâr; ilmeisesti|görünüşe göre; ilmeikäs|ifade dolu; ilmeetön|ifadesiz
+#pohtia|düşünüp taşınmak|B1|dil|
+pohdinta|değerlendirme, düşünme; pohdiskella|enine boyuna düşünmek; pohtiminen|düşünme; pohdiskelu|düşünüp taşınma; pohdiskeleva|düşünceli, irdeleyen
+#välttää|kaçınmak|B1|genel|
+välttämätön|zorunlu, kaçınılmaz; välttämättä|mutlaka; välttyä|kurtulmak, uzak kalmak; vältellä|kaçınıp durmak; välttämättömyys|zorunluluk; välttäminen|kaçınma; välttävä|idare eder, geçer (not); välttely|kaçınma
+#riittää|yetmek|A2|genel|
+riittävä|yeterli; riittävästi|yeterince; riittämätön|yetersiz; riittoisa|bereketli, uzun dayanan; riittämättömyys|yetersizlik; riittävyys|yeterlilik
+#hiljaa|sessizce, yavaşça|A2|sıfat|
+hiljainen|sessiz; hiljaisuus|sessizlik; hiljentää|sesini kısmak, yavaşlatmak; hiljentyä|sessizleşmek; hiljaisesti|sessizce; hiljattain|geçenlerde|h; hiljalleen|yavaş yavaş; hiljetä|sessizleşmek
+#hidas|yavaş|A2|sıfat|
+hitaasti|yavaşça; hidastaa|yavaşlatmak; hidastua|yavaşlamak; hitaus|yavaşlık; hidaste|hız kesici, tümsek; hidastus|yavaşlatma; hidastuminen|yavaşlama; hidastella|oyalanmak
+#tyytyä|yetinmek|B1|duygular|
+tyytyväinen|memnun; tyytymätön|memnuniyetsiz; tyytyväisyys|memnuniyet; tyytymättömyys|memnuniyetsizlik; tyydyttää|tatmin etmek; tyydyttävä|tatmin edici; asiakastyytyväisyys|müşteri memnuniyeti; tyydytys|tatmin; itsetyytyväinen|kendini beğenmiş; tyytyväisesti|memnuniyetle
+#tavara|eşya, mal|A2|alışveriş|
+tavaratalo|büyük mağaza; matkatavara|bagaj; tavaramerkki|ticari marka; tavarajuna|yük treni; löytötavara|bulunmuş eşya; tavaraliikenne|yük taşımacılığı; käsimatkatavara|el bagajı
+#ampua|ateş etmek, vurmak|B1|toplum|
+ampuja|atıcı, ateş eden; ammunta|atış; ammus|mermi, cephane; ampuminen|ateş etme; ammuskella|sağa sola ateş etmek; ammuskelu|silahlı saldırı, ateş açma; ampumarata|atış poligonu; ampumahiihto|biatlon; ampuma-ase|ateşli silah; ampiainen|yaban arısı|h
+#uhri|kurban|B1|toplum|
+uhrata|feda etmek, kurban etmek; uhraus|fedakârlık, kurban; uhrautua|kendini feda etmek; uhrautuva|fedakâr; uhrautuvainen|fedakâr; kuolonuhri|ölü (kazada); uhrautuminen|fedakârlık; sotauhri|savaş kurbanı
+#asettaa|yerleştirmek, koymak|B1|genel|
+asetus|ayar, kararname; asettua|yerleşmek; asetelma|düzenleme, natürmort; asettaminen|yerleştirme
+#asentaa|kurmak, monte etmek|B1|teknoloji|
+asento|duruş, pozisyon; asennus|kurulum, montaj; asenne|tutum; asentaja|montajcı; sähköasentaja|elektrikçi; asennoitua|tavır almak; putkiasentaja|tesisatçı
+#harkita|düşünüp tartmak|B1|dil|
+harkinta|düşünüp tartma, takdir; harkittu|düşünülmüş; harkitsematon|düşüncesizce yapılan; harkinta-aika|düşünme süresi; harkitseva|ihtiyatlı; harkitsevainen|ihtiyatlı; harkitusti|bilinçli olarak
+#miettiä|düşünmek, kafa yormak|A2|dil|
+mietintö|komisyon raporu; mietiskellä|meditasyon yapmak, derin düşünmek; miettiminen|düşünme; mietelause|özdeyiş; mietiskely|meditasyon; mietteliäs|düşünceli; miete|düşünce
+#luulla|sanmak|A2|dil|
+luulo|sanı; epäluulo|kuşku, güvensizlik; ennakkoluulo|önyargı; ennakkoluuloinen|önyargılı; ennakkoluuloton|önyargısız; harhaluulo|yanılgı; luulotella|kuruntu yapmak; epäluuloinen|kuşkucu; luulosairas|hastalık hastası; luultavasti|muhtemelen
+#haave|hayal|B1|duygular|
+haaveilla|hayal kurmak; haaveilu|hayal kurma; haaveilija|hayalperest; haaveellinen|hayalci, romantik; haavekuva|hayal
+#keksiä|icat etmek, uydurmak|B1|okul|
+keksintö|icat; keksijä|mucit; kekseliäs|yaratıcı, buluşçu; kekseliäisyys|buluşçuluk; keksiminen|icat etme
+#havaita|fark etmek, gözlemlemek|B1|okul|
+havainto|gözlem; havainnoida|gözlem yapmak; havaintokyky|algılama yetisi; havainnollinen|görsel, somut; havainnollistaa|somutlaştırarak göstermek; aistihavainto|duyusal algı; havaitseminen|fark etme; havainnointi|gözlemleme; näköhavainto|görgü bildirimi, görsel gözlem
+#kiusa|eziyet, sıkıntı|B1|okul|
+kiusata|zorbalık etmek, rahatsız etmek; kiusaaminen|zorbalık; kiusaaja|zorba; koulukiusaaminen|okul zorbalığı; kiusaus|ayartı; kiusallinen|utandırıcı, sıkıntılı; kiusattu|zorbalığa uğrayan; työpaikkakiusaaminen|iş yerinde zorbalık; kiusoitella|takılmak, şaka yapmak
+#myrsky|fırtına|A2|doğa|
+myrskyinen|fırtınalı; myrskyisä|fırtınalı; lumimyrsky|kar fırtınası; hirmumyrsky|kasırga; ukkosmyrsky|gök gürültülü fırtına; myrskytä|fırtına çıkmak; hiekkamyrsky|kum fırtınası; myrskyvaroitus|fırtına uyarısı; myrskytuuli|fırtına rüzgârı
+#hylätä|terk etmek, reddetmek|B1|genel|
+hylkääminen|reddetme, terk etme; hylätty|terk edilmiş, reddedilmiş; hylkiö|dışlanmış kimse; hylky|gemi enkazı, ıskarta
+#muoti|moda|B1|giyim|
+muodikas|modaya uygun; muotinäytös|defile; muotisuunnittelija|moda tasarımcısı; muodikkaasti|modaya uygun şekilde; muotitalo|moda evi; muotilehti|moda dergisi
+#mainos|reklam|A2|alışveriş|
+mainostaa|reklamını yapmak; mainonta|reklamcılık|?; mainostaja|reklam veren; mainoskatko|reklam arası; mainostoimisto|reklam ajansı; televisiomainos|televizyon reklamı; mainoslause|slogan; mainostaminen|reklam yapma
+#kriisi|kriz|B1|toplum|
+kriisiapu|kriz yardımı; kriisitilanne|kriz durumu; ikäkriisi|yaş krizi; identiteettikriisi|kimlik krizi; pakolaiskriisi|mülteci krizi; energiakriisi|enerji krizi
+#politiikka|siyaset, politika|B1|toplum|
+poliittinen|siyasi|?; poliitikko|siyasetçi|?; poliittisesti|siyasi olarak; ulkopolitiikka|dış politika; sisäpolitiikka|iç politika; talouspolitiikka|ekonomi politikası; politikoida|siyaset yapmak|?; sosiaalipolitiikka|sosyal politika; asuntopolitiikka|konut politikası; ympäristöpolitiikka|çevre politikası; epäpoliittinen|siyaset dışı
+#kulttuuri|kültür|B1|toplum|
+kulttuurinen|kültürel; kulttuurishokki|kültür şoku; monikulttuurinen|çok kültürlü; monikulttuurisuus|çok kültürlülük; kulttuurihistoria|kültür tarihi; ruokakulttuuri|yemek kültürü; nuorisokulttuuri|gençlik kültürü; alakulttuuri|alt kültür; kulttuuriero|kültür farkı; kulttuurielämä|kültür hayatı; populaarikulttuuri|popüler kültür
+#sosiaalinen|sosyal|B1|toplum|
+sosiaaliturva|sosyal güvenlik; sosiaalitoimisto|sosyal hizmetler ofisi; sosiaalityö|sosyal hizmet (iş); sosiaalityöntekijä|sosyal hizmet uzmanı; sosiaalietuus|sosyal yardım ödeneği; epäsosiaalinen|asosyal; sosiaalisuus|sosyallik; sosiaalistua|sosyalleşmek; sosiaalisesti|sosyal açıdan
+#demokratia|demokrasi|B1|toplum|
+demokraattinen|demokratik; demokraatti|demokrat|?; demokraattisesti|demokratik biçimde; epädemokraattinen|demokratik olmayan; sosiaalidemokraatti|sosyal demokrat; demokratisoida|demokratikleştirmek|?
+#puolue|parti (siyasi)|B1|toplum|
+puolueellinen|taraflı; puolueeton|tarafsız; puolueettomuus|tarafsızlık; hallituspuolue|iktidar partisi; oppositiopuolue|muhalefet partisi; puoluejohtaja|parti lideri; puoluekokous|parti kongresi; puolueellisuus|taraflılık; puolueohjelma|parti programı
+#yhdistää|birleştirmek|B1|toplum|
+yhdistys|dernek; yhdistelmä|bileşim, kombinasyon; yhdistyä|birleşmek; yhdistäminen|birleştirme; yhdistyminen|birleşme; yhdistelmäajoneuvo|çekici römork, tır|?; yhdistetty|birleşik; yhdistellä|bir araya getirmek; urheiluyhdistys|spor derneği|?
+#terveys|sağlık|A2|sağlık|
+terveydenhuolto|sağlık hizmetleri; terveydenhoitaja|halk sağlığı hemşiresi; mielenterveys|ruh sağlığı; työterveys|iş sağlığı; terveydentila|sağlık durumu; terveysasema|sağlık ocağı; kansanterveys|halk sağlığı; terveystarkastus|sağlık muayenesi; työterveyshuolto|iş sağlığı hizmeti; terveysriski|sağlık riski; terveystieto|sağlık bilgisi (ders); hammasterveys|diş sağlığı
+#allergia|alerji|B1|sağlık|
+allerginen|alerjik; allergikko|alerjisi olan kişi; siitepölyallergia|polen alerjisi; ruoka-allergia|besin alerjisi; allergialääke|alerji ilacı; pähkinäallergia|kuruyemiş alerjisi; eläinallergia|hayvan alerjisi; allergisoida|alerji yapmak
+#stressi|stres|B1|sağlık|
+stressaantua|strese girmek; stressata|strese sokmak, stres yapmak; stressaantunut|stresli; stressaava|stresli (durum); työstressi|iş stresi; stressitön|stressiz; stressihormoni|stres hormonu
+#verenpaine|tansiyon|B1|sağlık|
+verenpainetauti|yüksek tansiyon hastalığı; verenpainelääke|tansiyon ilacı; verenpainemittari|tansiyon aleti
+#flunssa|soğuk algınlığı, grip|A2|sağlık|
+flunssainen|gripli; flunssakausi|grip mevsimi
+#rahoittaa|finanse etmek|B1|iş|
+rahoitus|finansman; rahoittaja|finansör; rahoittaminen|finanse etme; joukkorahoitus|kitle fonlaması; rahoituslaitos|finans kurumu; rahoitusala|finans sektörü|?
+#sijoittaa|yatırım yapmak, yerleştirmek|B1|iş|
+sijoitus|yatırım; sijoittaja|yatırımcı; sijoittua|yer almak, konumlanmak; sijoittaminen|yatırım yapma, yerleştirme; sijoitusrahasto|yatırım fonu; sijoitusasunto|yatırımlık daire
+#laatia|hazırlamak, kaleme almak|B1|iş|
+laatija|hazırlayan (belge); laatiminen|hazırlama (belge)
+#tavoittaa|ulaşmak, yetişmek|B1|iş|
+tavoite|hedef; tavoitella|hedeflemek, peşinden koşmak; päätavoite|ana hedef; tavoitteellinen|hedefe yönelik; ilmastotavoite|iklim hedefi; tavoittelu|peşinden koşma
+#teho|güç, etki|B1|iş|
+tehokas|etkili, verimli; tehokkuus|verimlilik; tehokkaasti|verimli şekilde; tehostaa|verimli hale getirmek; tehostua|daha verimli olmak; tehottomuus|verimsizlik; tehoton|verimsiz; energiatehokkuus|enerji verimliliği; kustannustehokas|maliyet açısından verimli; tehostaminen|verimi artırma; tehota|etki etmek; teho-osasto|yoğun bakım servisi; tehosekoitin|blender
+#rekrytoida|işe almak|B1|iş|
+rekrytointi|işe alım; rekrytoija|işe alım uzmanı
+#kustantaa|masrafını karşılamak; yayımlamak|B1|iş|
+kustannus|maliyet; kustantaja|yayıncı; kustantamo|yayınevi; elinkustannukset|yaşam giderleri; kustannusarvio|maliyet tahmini; asumiskustannukset|konut giderleri
+#erota|ayrılmak, boşanmak|B1|aile|
+erottaa|ayırmak, işten çıkarmak; erotus|fark (çıkarma); eroaminen|ayrılma, istifa; erottaminen|ayırma, işten çıkarma; erottua|göze çarpmak; eroava|farklı; erotella|ayırt etmek
+#adoptio|evlat edinme|B1|aile|
+adoptoida|evlat edinmek; adoptiolapsi|evlatlık çocuk; adoptiovanhempi|evlat edinen ebeveyn
+#kihlata|nişanlamak|B1|aile|
+kihlautua|nişanlanmak; kihlaus|nişan; kihlattu|nişanlı (kişi); kihloissa|nişanlı (durum); kihlasormus|nişan yüzüğü; kihlajaiset|nişan töreni; kihlapari|nişanlı çift; kihlautuminen|nişanlanma
+#identiteetti|kimlik|B1|toplum|
+kulttuuri-identiteetti|kültürel kimlik; sukupuoli-identiteetti|cinsiyet kimliği; identiteettivarkaus|kimlik hırsızlığı
+#kotoutua|yeni ülkeye uyum sağlamak|B1|toplum|
+kotouttaa|uyum sağlatmak|?; kotouttaminen|uyum sağlatma; kotoutuminen|uyum (göçmenlerin); kotoutumiskoulutus|uyum eğitimi; kotoutumissuunnitelma|uyum planı
+#pakolainen|mülteci|B1|toplum|
+pakolaisleiri|mülteci kampı; pakolaisuus|mültecilik; kiintiöpakolainen|kota mültecisi; pakolaiskeskus|mülteci merkezi; sotapakolainen|savaş mültecisi
+#kansalainen|vatandaş|B1|toplum|
+kansalaisuus|vatandaşlık; kansalaisjärjestö|sivil toplum kuruluşu; kansalaisoikeus|vatandaşlık hakkı; kaksoiskansalaisuus|çifte vatandaşlık; kansalaisaloite|vatandaş girişimi (yasa teklifi); kansalaisopisto|halk eğitim merkezi; maailmankansalainen|dünya vatandaşı; kansalaissota|iç savaş; kansalaistottelemattomuus|sivil itaatsizlik; kansalaistaa|vatandaşlığa almak; kansalaisyhteiskunta|sivil toplum; kansalaisvelvollisuus|vatandaşlık görevi
+#rasismi|ırkçılık|B1|toplum|
+rasisti|ırkçı (kişi); rasistinen|ırkçı (sıfat)
+#väkivalta|şiddet|B1|toplum|
+väkivaltainen|şiddet içeren, saldırgan; perheväkivalta|aile içi şiddet; väkivaltaisesti|şiddet kullanarak; lähisuhdeväkivalta|yakın ilişkide şiddet; väkivallaton|şiddetsiz; väkivaltaisuus|saldırganlık; väkivallattomuus|şiddetsizlik
+#huijata|dolandırmak, hile yapmak|B1|toplum|
+huijari|dolandırıcı; huijaus|dolandırıcılık; huijausviesti|dolandırıcılık mesajı; huijaaminen|dolandırma
+#ryöstää|soymak, gasbetmek|B1|toplum|
+ryöstö|soygun; ryöstäjä|soyguncu; pankkiryöstö|banka soygunu; pankkiryöstäjä|banka soyguncusu; ryöstely|yağma; ryöstösaalis|ganimet
+#valmistaa|hazırlamak, üretmek|B1|iş|
+valmistua|mezun olmak, tamamlanmak; valmistus|üretim, imalat; valmistaja|üretici; valmistautua|hazırlanmak; valmistautuminen|hazırlanma; valmistella|hazırlık yapmak; valmistelu|hazırlık; valmistujaiset|mezuniyet kutlaması; valmistuminen|mezuniyet, tamamlanma; valmistaminen|üretme; valmistautunut|hazırlıklı
+#vertainen|eş, denk|B1|sağlık|
+vertaistuki|akran desteği; vertaistukiryhmä|akran destek grubu
+#hajota|dağılmak, bozulmak|B1|genel|
+hajottaa|dağıtmak, bozmak; hajoaminen|dağılma, çözülme
+#epäonnistua|başarısız olmak|B1|iş|
+epäonnistuminen|başarısızlık; epäonnistunut|başarısız
+#rauhoittaa|sakinleştirmek|B1|duygular|
+rauhoittua|sakinleşmek; rauhoittava|sakinleştirici; rauhoittuminen|sakinleşme; rauhoitus|koruma altına alma (hayvan); rauhoittavasti|yatıştırıcı biçimde; rauhoitella|yatıştırmak
+#lohtu|teselli|B1|duygular|
+lohduttaa|teselli etmek; lohdutus|teselli etme; lohduttava|teselli edici; lohduton|teselli edilemez; lohduttautua|kendini avutmak; lohdutuspalkinto|teselli ödülü
+#kehua|övmek|B1|dil|
+kehu|övgü; kehuskella|övünmek; kehuminen|övme
+#moittia|azarlamak, eleştirmek|B1|dil|
+moite|eleştiri, kınama; moitteeton|kusursuz; moitteettomasti|kusursuzca; moittiminen|azarlama
+#kritiikki|eleştiri|B1|dil|
+kriitikko|eleştirmen|?; kriittinen|eleştirel, kritik|?; kritisoida|eleştirmek|?; kriittisesti|eleştirel biçimde; itsekritiikki|özeleştiri; kriittisyys|eleştirellik
+#väittää|iddia etmek|B1|dil|
+väite|iddia; väittely|tartışma, münazara; väitellä|tartışmak, münazara etmek; väitöskirja|doktora tezi; väitös|doktora savunması; vastaväite|itiraz; väittelijä|tartışmacı; väittämä|sav, önerme
+#kommentti|yorum|B1|dil|
+kommentoida|yorum yapmak; kommentointi|yorum yapma; kommentoija|yorumcu; kommentaattori|yorumcu (spor)|?
+#aihe|konu|B1|dil|
+aiheuttaa|neden olmak; aiheeton|yersiz, nedensiz; aiheuttaja|neden olan, etken; puheenaihe|konuşma konusu; aihealue|konu alanı; aiheellinen|yerinde, haklı; aiheutua|kaynaklanmak; aiheuttaminen|neden olma; keskustelunaihe|tartışma konusu
+#sisältää|içermek|B1|genel|
+sisältö|içerik; sisältyä|dahil olmak; sisällyttää|dahil etmek; sisällysluettelo|içindekiler; sisällöntuottaja|içerik üreticisi; sisällytys|dahil etme; sisällöllinen|içeriğe ilişkin; sisällökäs|içeriği zengin
+#omaksua|benimsemek|B1|okul|
+omaksuminen|benimseme, edinme; kielenomaksuminen|dil edinimi
+#arvostaa|değer vermek|B1|duygular|
+arvostus|saygınlık, takdir; arvostettu|saygın; arvostelu|eleştiri, değerlendirme; arvostella|eleştirmek, değerlendirmek; arvostava|takdir eden; arvosteluasteikko|not ölçeği; arvostelija|eleştirmen; kirja-arvostelu|kitap eleştirisi; arvostaminen|değer verme
+#maksu|ödeme, ücret|A2|alışveriş|
+maksuton|ücretsiz; maksutapa|ödeme şekli; maksullinen|ücretli; käteismaksu|nakit ödeme; osamaksu|taksit; maksuaika|ödeme süresi; maksukortti|ödeme kartı; myöhästymismaksu|gecikme ücreti; ennakkomaksu|ön ödeme; korttimaksu|kartla ödeme; lähimaksu|temassız ödeme; maksukyky|ödeme gücü; maksuhäiriö|ödeme güçlüğü kaydı; maksuhäiriömerkintä|ödeme sicil kaydı
+#tarjous|indirim, teklif|A2|alışveriş|
+erikoistarjous|özel indirim; tarjoushinta|indirimli fiyat; tarjouskilpailu|ihale; tarjouspyyntö|teklif isteği; työtarjous|iş teklifi; vastatarjous|karşı teklif
+#aste|derece|B1|genel|
+lämpöaste|artı derece (sıcaklık); pakkasaste|eksi derece; asteikko|ölçek; asteittain|kademeli olarak; yläaste|ortaokul (eski); ala-aste|ilkokul (eski); asteittainen|kademeli; työttömyysaste|işsizlik oranı
+#luonnos|taslak|B1|sanat|
+luonnostella|taslağını çizmek; luonnoslehtiö|eskiz defteri; lakiluonnos|yasa taslağı; luonnostelu|taslak çizme
+#tausta|arka plan, geçmiş|B1|toplum|
+taustakuva|arka plan resmi; taustamusiikki|fon müziği; taustatieto|arka plan bilgisi; maahanmuuttajataustainen|göçmen kökenli; koulutustausta|eğitim geçmişi; taustatekijä|arka plandaki etken|?; taustatyö|ön araştırma
+#rakenne|yapı|B1|dil|
+rakenteellinen|yapısal; lauserakenne|cümle yapısı; ikärakenne|yaş yapısı; yhteiskuntarakenne|toplum yapısı
+#seikkailla|macera yaşamak|B1|hobi|
+seikkailu|macera; seikkailija|maceracı; seikkailunhaluinen|macera seven; seikkailupuisto|macera parkı; seikkailuelokuva|macera filmi
+#yleisö|seyirci, halk|B1|hobi|
+yleisötapahtuma|halka açık etkinlik; yleisönosasto|okur köşesi; teatteriyleisö|tiyatro seyircisi|?; kohdeyleisö|hedef kitle
+#keho|vücut|B1|vücut|
+kehollinen|bedensel; kehonrakennus|vücut geliştirme; kehonkieli|beden dili; kehonkuva|beden algısı|?; kehonrakentaja|vücut geliştirmeci
+#aivot|beyin|B1|vücut|
+aivovamma|beyin travması; aivoverenvuoto|beyin kanaması; aivotärähdys|beyin sarsıntısı; aivopesu|beyin yıkama; aivoinfarkti|inme; aivohalvaus|felç, inme; aivokasvain|beyin tümörü; aivokuollut|beyin ölümü gerçekleşmiş; aivoriihi|beyin fırtınası
+#elin|organ|B1|vücut|
+elimistö|organizma, vücut; sisäelin|iç organ; elinsiirto|organ nakli; sukupuolielin|cinsel organ; hengityselimet|solunum organları; elinluovutus|organ bağışı; elimellinen|organik (bedensel); aistinelin|duyu organı; toimielin|kurul, organ (kurum)
+#aisti|duyu|B1|vücut|
+aistia|algılamak, sezmek; näköaisti|görme duyusu; kuuloaisti|işitme duyusu; hajuaisti|koku duyusu; makuaisti|tat alma duyusu; tuntoaisti|dokunma duyusu; aistillinen|şehvetli, duyusal; aistimus|duyum; tasapainoaisti|denge duyusu
+#kasvi|bitki|A2|doğa|
+kasvisruoka|sebze yemeği, vejetaryen yemek; kasvillisuus|bitki örtüsü; huonekasvi|ev bitkisi; kasvihuone|sera; kasvihuoneilmiö|sera etkisi; kasvissyöjä|vejetaryen; kasvihuonekaasu|sera gazı; kasvitiede|botanik; hyötykasvi|faydalı bitki; viljelykasvi|tarım bitkisi; ruukkukasvi|saksı bitkisi; kasvis|sebze; rikkakasvi|yabani ot; myrkkykasvi|zehirli bitki; kasviöljy|bitkisel yağ; kasvisto|flora
+#myrkky|zehir|B1|doğa|
+myrkyllinen|zehirli; myrkyttää|zehirlemek; myrkytys|zehirlenme; ruokamyrkytys|gıda zehirlenmesi; myrkytön|zehirsiz; vastamyrkky|panzehir; alkoholimyrkytys|alkol zehirlenmesi; ympäristömyrkky|çevre zehri; myrkyttyä|zehirlenmek; hyönteismyrkky|böcek ilacı; rotanmyrkky|fare zehri; häkämyrkytys|karbonmonoksit zehirlenmesi
+#öljy|yağ, petrol|B1|doğa|
+raakaöljy|ham petrol; oliiviöljy|zeytinyağı; öljyinen|yağlı; ruokaöljy|yemeklik yağ; rypsiöljy|kanola yağı; öljynporauslautta|petrol platformu; öljymaalaus|yağlı boya tablo; öljyonnettomuus|petrol sızıntısı kazası; auringonkukkaöljy|ayçiçek yağı; lämmitysöljy|kalorifer yakıtı; öljytä|yağlamak
+#kaasu|gaz|B1|doğa|
+maakaasu|doğal gaz; kaasuliesi|gazlı ocak; kaasupoljin|gaz pedalı; pakokaasu|egzoz gazı; kaasuputki|gaz borusu; kyynelkaasu|göz yaşartıcı gaz; kaasumainen|gaz halinde; kaasupullo|gaz tüpü; biokaasu|biyogaz; kaasuttaa|gaza basmak; kaasunaamari|gaz maskesi
+#rotu|ırk, cins|B1|toplum|
+rotusyrjintä|ırk ayrımcılığı; koirarotu|köpek cinsi; rodullinen|ırksal; rotuerottelu|ırk ayrımı (segregasyon); sekarotuinen|melez; rotukoira|cins köpek; ihmisrotu|insan ırkı; puhdasrotuinen|safkan
+#terapia|terapi|B1|sağlık|
+terapeutti|terapist|?; psykoterapia|psikoterapi; fysioterapia|fizyoterapi; fysioterapeutti|fizyoterapist; psykoterapeutti|psikoterapist; toimintaterapia|ergoterapi; puheterapeutti|konuşma terapisti; ryhmäterapia|grup terapisi; terapeuttinen|terapötik; puheterapia|konuşma terapisi
+#valhe|yalan|B1|dil|
+valheellinen|yalan, sahte; valheellisesti|yalan söyleyerek; valheenpaljastin|yalan makinesi
+#teknologia|teknoloji|B1|teknoloji|
+teknologinen|teknolojik; bioteknologia|biyoteknoloji; tietoteknologia|bilişim teknolojisi; teknologiateollisuus|teknoloji sanayisi; huipputeknologia|ileri teknoloji; nanoteknologia|nanoteknoloji

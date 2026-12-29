@@ -1,0 +1,80 @@
+iltapala|akşam atıştırması
+laskettelu|yokuş aşağı kayak, pist kayağı
+nauhoittaa|banda almak, kaydetmek
+hätätila|olağanüstü hâl, acil durum
+rikostutkija|dedektif, suç araştırmacısı
+rikospoliisi|suç araştırma polisi, dedektif polis
+pakettiauto|panelvan
+perheenäiti|çocuklu anne
+vuokratyö|kiralık işçilik (aracı firma üzerinden)
+niskatuki|boyunluk, koltuk başlığı
+joulutorttu|yıldız biçimli erikli Noel çöreği
+puvusto|giysiler, kostümler
+presidentillinen|cumhurbaşkanına ait, başkana yakışır
+suljin|obtüratör (fotoğraf makinesi), kapak
+ohjain|kumanda kolu, sürücü (bilgisayar)
+kierre|sarmal, vida dişi
+käskynhaltija|genel vali
+jännittää|heyecanlandırmak, germek
+yhdistelmäajoneuvo|tır, römorklu araç
+keskitys|yoğunlaştırma, orta (futbolda)
+hätäpoistuminen|acil tahliye, acil çıkış
+välttämättä|mutlaka, illa
+kaasuttaa|gaza basmak, gazlamak
+pitkävetoinen|uzun ve sıkıcı
+hovimestari|başgarson, kâhya
+rikollisuus|suç işleme, suçluluk
+ystävänpäivä|Sevgililer Günü (Finlandiya'da Dostluk Günü)
+ihmisyys|insan olma, insanlık
+sijoitus|yatırım, sıralamadaki yer
+kylmälaukku|soğutucu çanta
+viha|nefret, öfke
+kevytmaito|yarım yağlı süt
+hävittäjä|savaş uçağı, destroyer
+välilasku|ara iniş
+kotieläin|evcil hayvan, çiftlik hayvanı
+käsittää|kavramak, anlamak; kapsamak
+käsitys|anlayış, görüş
+ilmoitus|duyuru, ilan, bildirim
+ilmoittautua|kaydolmak
+ilmeisesti|anlaşılan, görünüşe göre
+kieltää|yasaklamak, inkâr etmek
+ansioluettelo|özgeçmiş (CV)
+roskaruoka|abur cubur, sağlıksız yemek
+taloudellinen|ekonomik, mali
+näyttö|ekran, gösterim
+voitto|zafer, kazanç
+puolue|siyasi parti
+itsepuolustus|kendini savunma, öz savunma
+hyötyä|yararlanmak, faydalanmak
+uskonnollinen|dinî, dindar
+yhteys|bağlantı, ilişki
+arvostus|saygı, takdir
+arvostella|eleştirmek, değerlendirmek
+saavuttaa|ulaşmak, elde etmek
+saavutus|başarı, kazanım
+asiakaspalvelu|müşteri hizmetleri
+väitellä|tartışmak, münazara etmek
+tavoittaa|yetişmek, ulaşmak
+tavoitella|peşinde olmak, hedeflemek
+muodonmuutos|başkalaşım, biçim değişimi
+tuotto|kazanç, getiri
+tuotemerkki|marka
+parisuhde|ilişki (romantik)
+valmistaja|üretici firma
+vaihtoehto|seçenek, alternatif
+erottaa|ayırmak, işten çıkarmak
+neuvottelu|müzakere, görüşme
+julkisivu|dış cephe
+ristiriita|çelişki, çatışma
+peruskoulu|ilköğretim okulu
+suorittaa|yerine getirmek, tamamlamak
+suoritus|performans, tamamlama, ödeme
+sijoittaa|yerleştirmek, yatırım yapmak
+palovamma|yanık (yara)
+löytötavara|bulunan eşya, kayıp eşya
+kaupunginosa|semt, mahalle
+asumistuki|kira yardımı, konut yardımı
+viljapelto|tahıl tarlası
+tarjous|teklif, indirim
+keskustelunaihe|sohbet konusu, tartışma konusu

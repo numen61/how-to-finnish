@@ -1,0 +1,46 @@
+puolue|taraf+(ek)
+ulkopuoli|dış+taraf
+äitipuoli|anne+üvey
+isäpuoli|baba+üvey
+velipuoli|erkek kardeş+üvey
+yläkerta|üst+kat
+alakerta|alt+kat
+elokuu|hasat+ay
+joulukuusi|Noel+ladin
+suolakurkku|tuz+salatalık
+kertolasku|çarpmak+hesap
+kertotaulu|çarpmak+tablo
+kokoinen|boy+(ek)
+paikata|yama+(ek)
+panimo|bira yapmak+(ek)
+arkipyhä|gündelik+bayram
+omaisuus|sahip olunan+(ek)
+tavanomainen|alışkanlık+benzer
+vierashuone|misafir+oda
+pukuhuone|giyinme+oda
+vieraskirja|misafir+kitap
+vierailla|misafir+(ek)
+auringonlasku|güneş+iniş
+laskuvarjo|iniş+gölge
+pakkolasku|zorunlu+iniş
+lukukausi|okuma+dönem
+oikoluku|düz+okuma
+liikemies|ticaret+erkek
+liiketoiminta|ticaret+faaliyet
+ovikello|kapı+zil
+soittokello|çalma+zil
+kirkonkello|kilise+çan
+sanomalehti|haber+gazete
+aikakauslehti|çağ+dergi
+iltapäivälehti|öğleden sonra+gazete
+lisälehti|ek+gazete
+lehdistö|gazete+(ek)
+lehtimies|gazete+erkek
+lipputanko|bayrak+direk
+liputtaa|bayrak+(ek)
+oppitunti|ders+saat
+äänestää|oy+(ek)
+vedonlyönti|bahis+vuruş
+vedota|bahis+(ek)
+laivankansi|gemi+güverte
+taiteilija|sanat+(ek)

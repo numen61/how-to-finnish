@@ -1,0 +1,30 @@
+vuokratyö|Finlandiya'ya özgü çalışma biçimi, Türkçede yerleşik karşılığından emin değilim
+isonen|kilisenin gençlik kampındaki yaşça büyük gönüllü, Türkçede tek kelimelik karşılığı yok
+neuvola|Finlandiya'ya özgü kurum, Türkiye'deki aile sağlığı merkezine yakın
+lääkäriasema|özel de olabilir belediyenin de olabilir, "özel klinik" dar kalabilir
+terveysasema|"sağlık ocağı" eski bir ad, "aile sağlığı merkezi" daha güncel olabilir
+terveyskeskus|"sağlık ocağı" eski bir ad, "aile sağlığı merkezi" daha güncel olabilir
+terveydenhoitaja|Finlandiya'ya özgü meslek, "halk sağlığı hemşiresi" yaklaşık karşılık
+kirkkoherra|kilise görevi, "başpapaz" yaklaşık karşılık
+virkavalta|hem makamlar hem polis anlamında kullanılıyor
+ruohonjuuritaso|mecaz: tabandaki insanlar, yerel düzey
+siirtolohkare|jeoloji terimi, "sürüklenmiş kaya" da olabilir
+kansalaisopisto|"halk eğitim merkezi" yaklaşık karşılık
+ammattikorkeakoulu|"uygulamalı bilimler üniversitesi" mi "meslek yüksekokulu" mu daha anlaşılır, emin değilim
+perustutkinto|okul türüne göre meslek diploması ya da lisans olabilir
+käskynhaltija|tarihî bir makam, Türkçe karşılığı yaklaşık
+suljin|günlük dilde "deklanşör" de deniyor
+hätäpoistuminen|"acil çıkış" mı "acil tahliye" mi, bağlama göre değişiyor
+maksuhäiriö|borcunu ödemeyenlere düşülen kayıt, Türkçede yerleşik karşılığından emin değilim
+kotouttaa|göçmenlerle ilgili resmî terim, "entegre etmek" de olabilir
+kotoutua|göçmenlerle ilgili resmî terim, "entegre olmak" da olabilir
+opintosuoritus|"ders kredisi" mi "tamamlanan ders" mi, emin değilim
+arkipyhä|hafta içine denk gelen resmî ya da dinî tatil
+peruskoulu|dokuz yıllık zorunlu okul, "ilköğretim" yaklaşık karşılık
+yläaste|7-9. sınıflar, bugün yläkoulu deniyor
+ala-aste|1-6. sınıflar, bugün alakoulu deniyor
+hallituspuolue|koalisyonda birden çok parti olabilir, "hükûmet partisi" de olabilir
+luottamusmies|"iş yeri sendika temsilcisi" daha tam olabilir
+niskoitella|"dikbaşlılık etmek" biraz eski bir söyleyiş
+yleissivistys|"genel kültür" yaklaşık karşılık
+välikausi|kış ile yaz arası giysi dönemi de kastedilir
