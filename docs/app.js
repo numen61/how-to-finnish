@@ -232,7 +232,7 @@ function settle(from) {
   if (drag?.on) return;
   const m = room(), s = magSize(), gap = 3, all = busy();
   const fit = (x, y) => x >= 4 && y >= 4 && x <= m.w && y <= m.h && !all.some(r => x < r[2] + gap && x + s > r[0] - gap && y < r[3] + gap && y + s > r[1] - gap);
-  const p = from || (want ? { x: want.x * m.w, y: want.y } : innerWidth < 900 ? { x: m.w, y: 4 } : { x: m.w - 20, y: innerHeight - s - 24 });
+  const p = from || (want ? { x: want.x * m.w, y: want.y } : innerWidth < 900 ? { x: m.w, y: 6 } : { x: m.w - 20, y: innerHeight - s - 24 });
   const x0 = Math.min(Math.max(p.x, 4), m.w), y0 = Math.min(Math.max(p.y, 4), m.h);
   if (fit(x0, y0)) return place(x0, y0);
   for (let d = 8; d < 1600; d += 8) for (let i = 0, n = Math.ceil(d / 5) + 8; i < n; i++) { const a = i / n * 2 * Math.PI, x = x0 + Math.cos(a) * d, y = y0 + Math.sin(a) * d; if (fit(x, y)) return place(x, y); }
@@ -269,7 +269,7 @@ mag.addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.
 const watch = new MutationObserver(() => later());
 ['#lib', '#prac', '#sufs'].forEach(q => watch.observe($(q), { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] }));
 addEventListener('hashchange', () => later(true)); addEventListener('resize', () => { menu(false); later(true); });
-document.fonts?.ready.then(() => { if (roots.length) fit(true); later(true); });
+document.fonts?.ready.then(() => later(true));
 
 // Yazılıştaki her parçanın altına anlamı: kök, öteki kök ve düz parçalar sözlük biçimlerinden sırayla
 function glossed(w) {
@@ -303,19 +303,8 @@ function drawFam() {
 <div class="note"><p class="tr">${esc(w.tr)}${lvl(w.lv)}</p>${detHtml(w)}</div></div>
 <div class="tray"><p>Bir parçaya dokun, <b lang="fi">${esc(r.w)}</b> ile birleşsin. Önce ne çıkacağını tahmin et.</p><div>${all.map(piece).join('')}</div></div>
 <div class="list"><h3>Kurduğun kelimeler</h3><ul>${got.map(x => `<li><b lang="fi">${esc(x.w)}</b> ${esc(x.tr)}</li>`).join('')}</ul>${got.length < all.length ? `<button class="lnk" data-all>Kalan ${all.length - got.length} kelimeyi de göster</button>` : ''}</div></div>`;
-  fit();
 };
-let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => roots.length && document.body.dataset.v === 'aile' && drawFam(), 60); });
-
-/* ---- aile sayfası tek ekrana sığar: gerekirse kapıdaki her şey biraz küçülür ---- */
-let fitFor = '', zoomed = 1;
-function fit(fresh) {
-  const d = $('.door'); if (!d || document.body.dataset.v !== 'aile') return;
-  const key = cur + innerWidth + 'x' + innerHeight, box = $('#lib'), min = innerWidth < 900 ? .78 : .6;
-  if (fresh || key !== fitFor) { fitFor = key; zoomed = 1; }
-  const over = () => d.getBoundingClientRect().height > box.clientHeight + 1;
-  for (d.style.zoom = zoomed; zoomed > min && over();) d.style.zoom = zoomed = Math.max(min, zoomed - .02);
-}
+let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => roots.length && document.body.dataset.v === 'aile' && drawFam(), 120); });
 
 /* ---- gezinme ---- */
 const go = h => { if (location.hash === '#' + h) route(); else location.hash = h; };
