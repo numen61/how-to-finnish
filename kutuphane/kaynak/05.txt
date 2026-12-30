@@ -23,7 +23,7 @@ riidellä|kavga etmek, tartışmak; riitely|kavga etme; riitaisa|kavgacı; riita
 #katua|pişman olmak|B1|duygular|
 katumus|pişmanlık; kaduttaa|pişmanlık vermek; katuja|pişman olan; katuva|pişman
 #kohdella|davranmak, muamele etmek|B1|duygular|
-kohtelu|muamele, davranış; kohtelias|kibar; kohteliaisuus|kibarlık, iltifat; kohteliaasti|kibarca; epäkohtelias|kaba, nezaketsiz; epäkohteliaasti|kabaca; huonokohtelu|kötü muamele
+kohtelu|muamele, davranış; kohtelias|kibar; kohteliaisuus|kibarlık, iltifat; kohteliaasti|kibarca; epäkohtelias|kaba, nezaketsiz; epäkohteliaasti|kabaca; huono kohtelu|kötü muamele
 #kiltti|uslu, iyi kalpli|A2|sıfat|
 kiltisti|uslu uslu, nazikçe; kiltteys|iyi kalplilik
 #laiska|tembel|A2|sıfat|

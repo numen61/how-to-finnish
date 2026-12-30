@@ -312,7 +312,7 @@ async function loadCum() {
   const by = new Map(raw.map(c => [c.w, c])), had = new Set(); cum = [];
   roots.forEach(r => [wordById.get('k-' + r.id), ...family(r.id)].forEach(w => { const c = by.get(w.w); if (c && !had.has(w.w)) { had.add(w.w); cum.push({ ...c, x: w, r, f: [w.w, w.tr, c.s, c.t].map(fold) }); } }));
 }
-const tiles = c => { let hit = false; return c.s.split(/\s+/).map(t => { const on = !hit && t.split(/[^\p{L}-]+/u).includes(c.m); hit ||= on; return `<span${on ? ' class="on"' : ''}>${esc(t)}</span>`; }).join(' '); };
+const tiles = c => { const m = c.m.split(' '); let i = 0; return c.s.split(/\s+/).map(t => { const on = i < m.length && t.split(/[^\p{L}-]+/u).includes(m[i]); if (on) i++; return `<span${on ? ' class="on"' : ''}>${esc(t)}</span>`; }).join(' '); };
 async function drawCum() {
   const el = $('#cum');
   if (!cum) { el.innerHTML = '<h2>Cümleler</h2><p>Cümleler yükleniyor…</p>'; try { await loadCum(); } catch (e) { console.error(e); el.innerHTML = '<h2>Cümleler</h2><p>Cümleler yüklenemedi. Sayfayı yenile.</p>'; return; } if (document.body.dataset.v !== 'cumleler') return; }

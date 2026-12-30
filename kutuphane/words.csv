@@ -2257,7 +2257,7 @@ r259w03,r259,r259w00,pitkittää,sürüncemede bırakmak,verb,türev,pitkä+-itt
 r259w04,r259,r259w00,pitkäaikainen,uzun süreli,adj,birleşik,pitkä+aikainen,uzun+erken,,29175,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,eşleşti,B1
 r259w05,r259,r259w00,pitkälti,büyük ölçüde,adv,türev,pitkä+-lti,uzun+(ek),-lti,21491,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,karşılaştırılamadı,B1
 r259w06,r259,r259w00,pitkästyä,sıkılmak,verb,türev,pitkä+-styä,uzun+(ek),-styä,,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,karşılaştırılamadı,B1
-r259w07,r259,r259w00,pitkävetoinen,uzun ve sıkıcı,noun,birleşik,pitkä+veto+-inen,uzun+çekiş+(ek),-inen,,,,,kesin,Claude (yapı ve Türkçe),hayır,karşılaştırılamadı,B1+
+r259w07,r259,r259w00,pitkäveteinen,uzun ve sıkıcı,adj,birleşik,pitkä+vetää+-einen,uzun+çekmek+(ek),-einen,,,,,kesin,Claude (yapı ve Türkçe),hayır,karşılaştırılamadı,B1+
 r260w00,r260,,pieni,küçük,adj,kök,,,,367,Pieni tyttö avasi ikkunan.,Küçük kız pencereyi açtı.,Tatoeba fi:5022264 tr:4095292,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,eşleşti,A1
 r260w01,r260,r260w00,pienentää,küçültmek,verb,türev,pieni+-ntää,küçük+(ek),-ntää,33139,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,eşleşti,A2
 r260w02,r260,r260w00,pienetä,küçülmek,verb,türev,pieni+-eta,küçük+(ek),-eta,,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,gözden geçirildi,B1+
@@ -3927,7 +3927,7 @@ r480w02,r480,r480w00,kohtelias,kibar,adj,türev,kohdella+-ias,davranmak+(ek),-ia
 r480w03,r480,r480w02,kohteliaisuus,"kibarlık, iltifat",noun,türev,kohtelias+-isuus,kibar+(ek),-isuus,10149,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,eşleşti,B1
 r480w04,r480,r480w02,kohteliaasti,kibarca,adv,türev,kohtelias+-sti,kibar+(ek),-sti,17129,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,eşleşti,B1
 r480w05,r480,r480w02,epäkohtelias,"kaba, nezaketsiz",adj,türev,epä-+kohtelias,+kibar,,14110,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,gözden geçirildi,B1
-r480w06,r480,r480w01,huonokohtelu,kötü muamele,noun,birleşik,huono+kohtelu,kötü+muamele,,,,,,kesin,Claude (yapı ve Türkçe),evet,karşılaştırılamadı,B1+
+r480w06,r480,r480w01,huono kohtelu,kötü muamele,noun,birleşik,huono+kohtelu,kötü+muamele,,,,,,kesin,Claude (yapı ve Türkçe),evet,karşılaştırılamadı,B1+
 r480w07,r480,r480w05,epäkohteliaasti,kabaca,adv,türev,epäkohtelias+-sti,kaba+(ek),-sti,,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,gözden geçirildi,B1+
 r481w00,r481,,kiltti,"uslu, iyi kalpli",adj,kök,,,,422,Ole kiltti ja soita ennen kuin tulet.,Lütfen gelmeden önce ara.,Tatoeba fi:3865700 tr:3865648,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,eşleşti,A2
 r481w01,r481,r481w00,kiltisti,"uslu uslu, nazikçe",adv,türev,kiltti+-sti,uslu+(ek),-sti,4276,,,,kesin,"Wiktionary (köken), Claude (Türkçe)",evet,karşılaştırılamadı,A2

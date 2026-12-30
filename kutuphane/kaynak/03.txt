@@ -179,7 +179,7 @@ aamupala|kahvaltı; välipala|ara öğün; iltapala|gece atıştırması; palape
 #palaa|yanmak|A2|doğa|palata (geri dönmek) ile karıştırma: palaa ikisinin de çekiminde görülür.
 palo|yangın; tulipalo|yangın; palokunta|itfaiye; palomies|itfaiyeci; palovamma|yanık (yara); palohälytys|yangın alarmı; palovaroitin|duman dedektörü; metsäpalo|orman yangını; paloasema|itfaiye istasyonu
 #pitkä|uzun|A1|sıfat|
-pituus|uzunluk, boy; pidentää|uzatmak; pitkittää|sürüncemede bırakmak; pitkäaikainen|uzun süreli; pitkälti|büyük ölçüde; pitkästyä|sıkılmak; pitkävetoinen|sıkıcı|h
+pituus|uzunluk, boy; pidentää|uzatmak; pitkittää|sürüncemede bırakmak; pitkäaikainen|uzun süreli; pitkälti|büyük ölçüde; pitkästyä|sıkılmak; pitkäveteinen|sıkıcı|h
 #pieni|küçük|A1|sıfat|
 pienentää|küçültmek; pienetä|küçülmek; pienoinen|minik; pienokainen|bebek, yavru; pienoismalli|maket; pienyritys|küçük işletme; pienituloinen|dar gelirli
 #peittää|örtmek|A2|ev|

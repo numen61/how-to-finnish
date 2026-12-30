@@ -46,7 +46,7 @@ syntyvyys|syntyä+-vyys
 rakastettu|rakastaa+-ttu
 palanen|pala+-nen
 pituus|pitkä+-uus
-pitkävetoinen|pitkä+veto+-inen
+pitkäveteinen|pitkä+vetää+-einen
 pienyritys|pieni+yritys
 maininta|mainita+-nta
 lupaava|luvata+-va
@@ -135,7 +135,7 @@ pettynyt|pettyä+-nyt
 ihailtava|ihailla+-ttava
 hermostunut|hermostua+-nut
 katuva|katua+-va
-huonokohtelu|huono+kohtelu
+huono kohtelu|huono+kohtelu
 keskusta|keskus+-ta
 matkakulut|matka+kulu
 kulunut|kulua+-nut
