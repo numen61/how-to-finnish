@@ -266,7 +266,7 @@ document.addEventListener('pointerdown', e => { if (!e.target.closest('#tema')) 
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#temalar').hidden) { menu(false); magBtn.focus(); } });
 mag.addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('#tema')) menu(false); });
 const watch = new MutationObserver(() => later());
-['#lib', '#prac', '#sufs'].forEach(q => watch.observe($(q), { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] }));
+['#lib', '#prac', '#sufs', '#cum'].forEach(q => watch.observe($(q), { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] }));
 addEventListener('hashchange', () => later(true)); let magW = innerWidth; addEventListener('resize', () => { if (innerWidth === magW && matchMedia('(pointer:coarse)').matches) return; magW = innerWidth; menu(false); later(true); });
 document.fonts?.ready.then(() => later(true));
 
@@ -306,23 +306,64 @@ function drawFam() {
 // Telefonda kaydırınca adres çubuğu yalnızca yüksekliği değiştirir; o zaman yeniden çizmek parçaları oynatır
 let rz = 0, famW = innerWidth; addEventListener('resize', () => { if (innerWidth === famW) return; famW = innerWidth; clearTimeout(rz); rz = setTimeout(() => roots.length && document.body.dataset.v === 'aile' && drawFam(), 120); });
 
+/* ---- cümleler: her cümle kapıya dizilmiş mıknatıslar ---- */
+let cum = null, cumN = 40, cumY = 0; // cumY: bir kelimeye gidilirken kalınan yer
+const cumW = new Map(); // yazılış -> sitedeki kelime
+async function loadCum() {
+  const raw = await fetch('data/cumleler.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
+  const by = new Map(raw.map(c => [c.w, c])), had = new Set(); cum = [];
+  roots.forEach(r => [wordById.get('k-' + r.id), ...family(r.id)].forEach(w => { if (!cumW.has(w.w)) cumW.set(w.w, w); const c = by.get(w.w); if (c && !had.has(w.w)) { had.add(w.w); cum.push({ ...c, x: w, r, f: [w.w, w.tr, c.s, c.t].map(fold) }); } }));
+}
+// Kutucuk yalnızca sitede olan kelimeye konur ve o kelimeyi açar: c.k = [kaçıncı parça, sitedeki kelime, bu cümlenin kelimesi mi]
+const go2 = w => w.k ? `data-root="${esc(w.r)}"` : `data-word="${esc(w.id)}"`;
+const tiles = c => {
+  const at = new Map(c.k.map(k => [k[0], k]));
+  return c.s.split(/\s+/).map((t, i) => {
+    const k = at.get(i), w = k && cumW.get(k[1]); if (!w) return `<span>${esc(t)}</span>`;
+    const [, a, m, z] = t.match(/^([^\p{L}]*)(.*?)([^\p{L}]*)$/u);
+    return `<span>${esc(a)}<button${k[2] ? ' class="on"' : ''} ${go2(w)} title="${esc(w.w)}: ${esc(w.tr)}">${esc(m)}</button>${esc(z)}</span>`;
+  }).join(' ');
+};
+async function drawCum() {
+  const el = $('#cum');
+  if (!cum) { el.innerHTML = '<h2>Cümleler</h2><p>Cümleler yükleniyor…</p>'; try { await loadCum(); } catch (e) { console.error(e); el.innerHTML = '<h2>Cümleler</h2><p>Cümleler yüklenemedi. Sayfayı yenile.</p>'; return; } if (document.body.dataset.v !== 'cumleler') return; }
+  if (!$('#cumList')) {
+    const opt = (k, a) => a.map(v => `<option value="${esc(v)}">${esc(v[0].toLocaleUpperCase('tr') + v.slice(1))}</option>`).join('');
+    el.innerHTML = `<h2>Cümleler</h2><p>Kutucuktaki kelimeler sitede var, dokununca ailesi açılır. Renkli kutucuk, altta yazan kelimenin cümledeki hâli.</p>
+<div class="filters"><select id="cLevel" aria-label="Seviye"><option value="">Tüm seviyeler</option>${opt('', LV)}</select><select id="cTheme" aria-label="Konu"><option value="">Tüm konular</option>${opt('', [...new Set(roots.map(r => r.theme).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'tr')))}</select></div><p id="cumCount" role="status"></p><div id="cumList"></div>`;
+    ['#cLevel', '#cTheme'].forEach(s => $(s).addEventListener('change', () => { cumN = 40; drawCum(); }));
+  }
+  const q = fold($('#q').value.trim()), lv = $('#cLevel').value, th = $('#cTheme').value;
+  let hits = cum.filter(c => (!lv || c.x.lv === lv) && (!th || c.r.theme === th));
+  if (q) { const s = c => c.f[0] === q || c.f[1].split(/[,;(]\s*/).some(t => t.trim() === q) ? 0 : c.f[0].startsWith(q) ? 1 : c.f[1].split(/[\s,;()]+/).some(t => t.startsWith(q)) ? 2 : c.f.some(t => t.split(/[^\p{L}\d-]+/u).some(p => p.startsWith(q))) ? 3 : 9; hits = hits.map(c => [s(c), c]).filter(x => x[0] < 9).sort((a, b) => a[0] - b[0]).map(x => x[1]); }
+  $('#cumCount').textContent = hits.length ? `${hits.length.toLocaleString('tr')} kelimenin cümlesi` : 'Buna uyan cümle yok. Daha kısa bir parça dene ya da seviye ve konu seçimini kaldır.';
+  let last = '';
+  $('#cumList').innerHTML = hits.slice(0, cumN).map(c => {
+    const head = !q && c.r.id !== last ? `<h3><span lang="fi">${esc(c.r.w)}</span> ailesi</h3>` : ''; last = c.r.id;
+    return `${head}<article><p class="tiles" lang="fi">${tiles(c)}</p><p class="ctr">${esc(c.t)}</p><div class="cw"><button class="lnk" ${go2(c.x)}><b lang="fi">${esc(c.w)}</b> ${esc(c.x.tr)}</button>${lvl(c.x.lv)}${sayBtn(c.s)}</div></article>`;
+  }).join('') + (hits.length > cumN ? `<button class="btn main" data-cum>Daha fazla göster</button>` : '');
+}
+
 /* ---- gezinme ---- */
 const go = h => { if (location.hash === '#' + h) route(); else location.hash = h; };
 function route() {
-  const h = location.hash.slice(1), v = h === 'alistirma' || h === 'ekler' || h === 'kokler' ? h : 'aile';
+  const h = location.hash.slice(1), v = h === 'alistirma' || h === 'ekler' || h === 'kokler' || h === 'cumleler' ? h : 'aile';
   document.body.dataset.v = v;
   if (v === 'aile') { const id = h.replace(/^kok-/, ''); const nu = rootById.has(id) ? id : cur || (rootById.has('jaa') ? 'jaa' : roots[0]?.id); if (nu !== cur) { cur = nu; if (wordById.get(open)?.r !== cur) open = ''; } }
-  $('#lib').hidden = v === 'alistirma' || v === 'ekler'; $('#prac').hidden = v !== 'alistirma'; $('#sufs').hidden = v !== 'ekler';
+  $('#lib').hidden = v === 'alistirma' || v === 'ekler' || v === 'cumleler'; $('#cum').hidden = v !== 'cumleler'; $('#prac').hidden = v !== 'alistirma'; $('#sufs').hidden = v !== 'ekler';
   document.querySelectorAll('nav a').forEach(a => a.hash === '#' + v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  if (v === 'alistirma') draw(); else if (v === 'ekler') drawSufs(); else { drawList(); drawFam(); const l = $('#list'), c = l.querySelector('[aria-current]'); if (c && (c.offsetTop - l.offsetTop < l.scrollTop || c.offsetTop - l.offsetTop + 60 > l.scrollTop + l.clientHeight)) l.scrollTop = c.offsetTop - l.offsetTop - 120; }
+  if (v === 'alistirma') draw(); else if (v === 'ekler') drawSufs(); else if (v === 'cumleler') { drawCum(); if (cumY) { const y = cumY; cumY = 0; scrollTo(0, y); requestAnimationFrame(() => scrollTo(0, y)); } } else { drawList(); drawFam(); const l = $('#list'), c = l.querySelector('[aria-current]'); if (c && (c.offsetTop - l.offsetTop < l.scrollTop || c.offsetTop - l.offsetTop + 60 > l.scrollTop + l.clientHeight)) l.scrollTop = c.offsetTop - l.offsetTop - 120; }
 }
 const top0 = () => scrollTo(0, 0);
 document.addEventListener('click', e => {
+  if (e.target.closest('nav a')) cumY = 0;
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (b.closest('#cumList') && ('word' in d || 'root' in d)) cumY = scrollY;
   if (b.id === 'temaBtn') { if (!dragged) menu($('#temalar').hidden); }
   else if ('tema' in d) setLook({ k: d.tema, t: Date.now() }, true);
   else if ('all' in d) { family(cur).forEach(w => made.add(w.id)); drawFam(); }
   else if ('open' in d) { open = d.open; drawFam(); $('.join').scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); document.querySelector(`.tray [data-open="${CSS.escape(open)}"]`)?.focus({ preventScroll: true }); }
+  else if ('cum' in d) { const n = cumN; cumN += 40; drawCum(); document.querySelectorAll('#cumList article')[n]?.querySelector('button').focus({ preventScroll: true }); }
   else if ('say' in d) say(d.say);
   else if ('root' in d) { open = ''; cur = ''; go('kok-' + d.root); top0(); }
   else if ('word' in d) { const w = wordById.get(d.word); open = w.id; cur = ''; go('kok-' + w.r); route(); document.querySelector('.det')?.parentNode.scrollIntoView({ block: 'center' }); }
@@ -336,8 +377,8 @@ document.addEventListener('click', e => {
   else if ('quit' in d) { ses = null; draw(); top0(); }
 });
 document.addEventListener('submit', e => { e.preventDefault(); if (e.target.id === 'typed') answer($('#ans').value); });
-$('#q').addEventListener('input', () => { const v = document.body.dataset.v; if (v !== 'aile' && v !== 'kokler') { cur ||= roots[0].id; } if (v !== 'kokler') go('kokler'); else drawList(); });
-$('#q').addEventListener('keydown', e => { if (e.key === 'Enter') $('#list button')?.click(); });
+$('#q').addEventListener('input', () => { const v = document.body.dataset.v; if (v === 'cumleler') { cumN = 40; drawCum(); return; } if (v !== 'aile' && v !== 'kokler') { cur ||= roots[0].id; } if (v !== 'kokler') go('kokler'); else drawList(); });
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter' && document.body.dataset.v !== 'cumleler') $('#list button')?.click(); });
 ['#fTheme', '#fLevel'].forEach(s => $(s).addEventListener('change', drawList));
 addEventListener('hashchange', route);
 
