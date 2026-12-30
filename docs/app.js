@@ -340,6 +340,16 @@ $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') $('#list butto
 ['#fTheme', '#fLevel'].forEach(s => $(s).addEventListener('change', drawList));
 addEventListener('hashchange', route);
 
+// Arama kutusunda, yazının sağında Türkçesi olan kelime sayısı; dar kutuda yazı kısalır
+function hint() {
+  if (!roots.length) return;
+  const q = $('#q'), s = getComputedStyle(q), c = document.createElement('canvas').getContext('2d'); c.font = `${s.fontWeight} ${s.fontSize} ${s.fontFamily}`;
+  const n = `(${new Set(items.filter(w => w.tr).map(w => w.w)).size.toLocaleString('tr')} kelime)`, w = q.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight) - 8;
+  const all = ['Fince ya da Türkçe ara: jaa, buz… ', 'Fince ya da Türkçe ara ', 'Fince, Türkçe ara ', 'Kelime ara '].map(t => t + n);
+  q.placeholder = all.find(t => c.measureText(t).width <= w) || all[3];
+}
+addEventListener('resize', hint); document.fonts?.ready.then(hint);
+
 async function boot(kept) {
   try {
     const get = f => fetch('data/' + f + '.json').then(r => { if (!r.ok) throw Error(f + ' ' + r.status); return r.json(); });
@@ -350,6 +360,7 @@ async function boot(kept) {
   items = [...roots.map(r => ({ id: 'k-' + r.id, r: r.id, w: r.w, tr: r.tr, segs: [[r.w, 'r']], eq: [[r.w, r.tr, 'r']], ex: r.ex, extr: r.extr, lv: r.level, k: 1 })), ...words]; items.forEach(w => wordById.set(w.id, w));
   const fill = (s, k) => { const v = [...new Set(roots.map(r => r[k]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'tr')); $(s).hidden = v.length < 2; $(s).insertAdjacentHTML('beforeend', v.map(x => `<option value="${esc(x)}">${esc(x[0].toLocaleUpperCase('tr') + x.slice(1))}</option>`).join('')); };
   fill('#fTheme', 'theme'); fill('#fLevel', 'level'); $('#filters').hidden = $('#fTheme').hidden && $('#fLevel').hidden;
+  hint();
   $('#foot').textContent = meta.note || '';
   if (kept?.q) $('#q').value = kept.q;
   if (kept?.ses?.ids?.every(i => wordById.has(i))) ses = kept.ses;
