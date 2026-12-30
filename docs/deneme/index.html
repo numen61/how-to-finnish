@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr" class="skin" data-look="kapi" data-pal="buz"><head><meta charset="utf-8">
+<title>Fince cümleler denemesi</title>
+<meta name="claude:search" content="Türkçe konuşanlar için Fince kelime ailesi sözlüğü ve alıştırma uygulaması. Bir kök arayıp ondan türeyen ve onunla kurulan kelimeleri Türkçe anlamlarıyla gezersin, sonra aralıklı tekrarla çalışırsın. Kök, kelimelerin ortasından geçen mavi bir sütunda hizalanır. Finnish-Turkish word family dictionary, vocabulary trainer, flashcards.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&family=Bitter:wght@400..700&family=Familjen+Grotesk:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#17132a);--ink:light-dark(#191433,#f1eefb);--soft:light-dark(#5b5672,#b3adca);
+--tint:light-dark(#eeedfb,#241f3d);--line:light-dark(#d5d2e6,#3b3558);
+--ice:light-dark(#2438c9,#3a4ce0);--onice:#ffffff;--icesoft:#d9defc;
+--band:light-dark(#e3e7ff,#2a2d63);--root:light-dark(#2438c9,#a9b4ff);--root2:light-dark(#00758f,#6ed3ea);
+--berry:light-dark(#c4123f,#ff8aa3);--ok:light-dark(#0b6b4f,#7fdcb8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--berry);outline-offset:2px}.sheet :focus-visible{outline-color:#fff}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+h2{font-size:34px;line-height:1.05;font-weight:600;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.2;font-weight:600}
+.soft{color:var(--soft)}
+.btn{min-height:44px;padding:8px 18px;border:1.5px solid var(--line);border-radius:8px;background:none;font-weight:600}
+.btn:hover{border-color:currentColor}
+.btn.main{background:var(--ice);border-color:var(--ice);color:var(--onice)}
+.lnk{min-height:32px;padding:0;border:0;background:none;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-align:left}
+
+/* üst çubuk */
+header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 28px;align-items:center;padding:14px max(3vw,16px)}
+header h1{font-size:20px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+#q{width:100%;max-width:460px;height:46px;padding:0 16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-size:17px}
+#q::placeholder{color:var(--soft);opacity:1}
+nav{display:flex;gap:4px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;text-decoration:none;font-weight:600}
+nav a:hover{background:var(--tint)}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+nav a[href="#kokler"]{display:none}
+
+/* kökler listesi + aile */
+main{display:grid;grid-template-columns:300px minmax(0,1fr);align-items:start;border-top:1px solid var(--line)}
+aside{position:sticky;top:0;height:100vh;height:100dvh;display:flex;flex-direction:column;border-right:1px solid var(--line)}
+.filters{display:flex;gap:8px;padding:12px}
+.filters select{flex:1;height:44px;padding:0 8px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+#list{flex:1;overflow-y:auto;padding:0 12px 24px}
+#list button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:baseline;width:100%;min-height:48px;padding:6px 12px;border:0;border-radius:8px;background:none;text-align:left}
+#list button:hover{background:var(--tint)}
+#list button[aria-current]{background:var(--ice);color:var(--onice)}
+#list b{font-size:20px;line-height:1.2;font-weight:600}
+#list i{font-style:normal;font-size:15px;grid-column:1;opacity:.8}
+#list small{font-size:14px;grid-column:2;grid-row:1/span 2;align-self:center;opacity:.8}
+#list p{padding:12px}
+
+/* ailenin başlığı: buz tabakası */
+.sheet{background:var(--ice);color:var(--onice);padding:clamp(24px,4vw,48px) clamp(16px,4vw,56px) 0}
+.sheet>:last-child{padding-bottom:26px}
+.sheet .word{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px}
+.sheet h2{font-size:clamp(64px,12vw,136px);line-height:.95;font-weight:700;letter-spacing:-.045em;overflow-wrap:anywhere}
+.sheet h2.long{font-size:clamp(46px,9vw,112px)}
+.sheet .tr{font-size:clamp(24px,3vw,36px);line-height:1.15}
+.sheet .say{margin-left:auto}
+.sheet .btn{border-color:#ffffff80}
+.sheet .btn.main{background:#fff;border-color:#fff;color:#2438c9}
+.sheet p{max-width:62ch;color:var(--icesoft)}
+.sheet .note{margin-top:14px}.sheet .note b{color:#fff;font-weight:600}
+.sheet .acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:20px}
+
+/* kelimeler: kök, sayfayı kesen sütunda hizalı */
+.fam{padding:0 clamp(16px,4vw,56px) 64px}
+#words{display:grid;grid-template-columns:fit-content(40%) max-content minmax(0,1fr) minmax(0,1.1fr);padding-left:6px}
+#words li{grid-column:1/-1;display:grid;grid-template-columns:subgrid}
+#words li::before{content:"";grid-column:2;grid-row:1/span 2;margin-inline:-6px;background:var(--band)}
+#words li:last-child{padding:0}
+#words .size{height:16px}
+#words .size b{height:0;overflow:hidden;grid-column:2;grid-row:1;visibility:hidden;font-size:24px;font-weight:600}
+.row{grid-column:1/-1;grid-row:1;position:relative;display:grid;grid-template-columns:subgrid;align-items:baseline;min-height:52px;padding:9px 0;border:0;background:none;text-align:left;font-size:24px;line-height:1.3;font-weight:500}
+.row:hover .mean,.row[aria-expanded=true] .mean{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.pre{grid-column:1;text-align:right;overflow-wrap:anywhere}
+.run{grid-column:2/span 2;overflow-wrap:anywhere}
+.run b,.key b{color:var(--root);font-weight:600}
+.row .x,.key .x,.eq .x,.ask .x{color:var(--root2)}
+.row .x{font-weight:600}.eq .x{font-weight:700}
+.key{padding-top:22px;font-size:16px;color:var(--soft)}
+.suf{color:var(--berry);font-weight:600}
+.mean{overflow-wrap:anywhere;hyphens:auto;font-size:18px;color:var(--ink);padding-left:16px}
+.mean em{font-style:normal;font-size:15px;color:var(--soft);margin-left:8px;white-space:nowrap}
+#words li.end::before{grid-row:1;height:64px;clip-path:polygon(0 0,100% 0,62% 72%,50% 100%,36% 66%)}
+.det{grid-column:3/-1;grid-row:2;margin:4px 0 20px 16px;padding:18px 20px;background:var(--tint);border-radius:0 12px 12px 12px;display:grid;gap:14px}
+.eq{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 12px;font-size:22px;line-height:1.25}
+.eq span{display:grid}.eq small{font-size:15px;color:var(--soft);font-weight:400}
+.eq .r{color:var(--root);font-weight:700}
+.ex{font-size:18px}.ex span{display:block;color:var(--soft);font-size:16px}
+.warn{font-size:15px;color:var(--berry)}
+.detacts{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:16px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:6px;padding-top:26px}
+.seg button{min-height:44px;padding:0 14px;border:1.5px solid #ffffff80;border-radius:8px;background:none;font-weight:600;font-size:16px}
+.seg button[aria-pressed=true]{background:#fff;border-color:#fff;color:#2438c9}
+
+
+.b1{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:6px;background:#ffb830;color:#2b1d00;font-size:14px;line-height:1.4;font-weight:700;letter-spacing:0;vertical-align:middle;white-space:nowrap}
+.b1.plus{background:#4a2300;color:#ffc861;box-shadow:inset 0 0 0 1.5px #ffb830}
+.sheet .b1{margin-left:0;font-size:17px;padding:2px 10px;align-self:center}
+
+/* alıştırma */
+.page{max-width:820px;margin:0 auto;padding:clamp(24px,5vw,64px) 16px 80px}
+.page>p{margin-top:12px;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:16px 48px;margin:28px 0}
+.stats b{display:block;font-size:52px;line-height:1;font-weight:600;letter-spacing:-.03em}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin-top:14px}
+.picks button{min-height:64px;padding:10px 14px;border:1.5px solid var(--line);border-radius:8px;background:none;text-align:left;line-height:1.25}
+.picks button:hover{border-color:var(--ice)}
+.picks b{display:block;font-size:20px}
+.bar{height:8px;border-radius:4px;background:var(--tint);overflow:hidden;margin-bottom:36px}
+.bar i{display:block;height:100%;background:var(--ice)}
+.ask{font-size:clamp(36px,8vw,68px);line-height:1.05;font-weight:700;letter-spacing:-.03em;margin:10px 0 24px;overflow-wrap:anywhere}
+.ask .r{color:var(--root)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts button{min-height:64px;padding:12px 18px;border:1.5px solid var(--line);border-radius:10px;background:none;text-align:left;font-size:19px;line-height:1.25;font-weight:500}
+.opts button:not(:disabled):hover{border-color:var(--ice)}
+.opts button:disabled{cursor:default;color:var(--soft)}
+.opts .yes,.opts .yes:disabled{border-color:var(--ok);color:var(--ok);font-weight:700}
+.opts .no,.opts .no:disabled{border-color:var(--berry);color:var(--berry);text-decoration:line-through}
+#typed{display:flex;flex-wrap:wrap;gap:10px}
+#ans{flex:1 1 240px;height:56px;padding:0 16px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);font-size:22px}
+#typed .k{width:52px;padding:0;font-size:20px}
+#typed .btn{min-height:56px}
+.fb{margin-top:22px;display:grid;gap:14px;padding:20px;border-radius:12px;background:var(--tint)}
+.fb h3.good{color:var(--ok)}.fb h3.bad{color:var(--berry)}
+
+/* ekler */
+.sufs>li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 28px;padding:24px 0;border-top:1px solid var(--line)}
+.sufs>li>b{font-size:28px;line-height:1.1;font-weight:700;color:var(--berry);letter-spacing:-.02em}
+.egs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px 24px;margin-top:12px;line-height:1.4}
+.more{margin-top:12px}
+.gh{margin-top:48px;padding-bottom:14px;font-size:24px}
+footer{padding:24px max(3vw,16px);border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+footer p{max-width:90ch}
+@media(max-width:899px){
+ header{grid-template-columns:minmax(0,1fr) auto;gap:10px 12px}
+ #qwrap{grid-column:1/-1;grid-row:2}#q{max-width:none}
+ nav a{padding:0 10px;font-size:16px}nav a[href="#kokler"]{display:flex}
+ main{display:block}
+ aside{position:static;height:auto;border:0}#list{overflow:visible}
+ body[data-v=aile] aside,body[data-v=kokler] #fam{display:none}
+}
+@media(max-width:640px){
+ header h1{grid-column:1/-1}#qwrap{grid-row:auto}nav{grid-column:1/-1;grid-row:3;justify-content:space-between}
+ .sheet .say{margin-left:0}
+ #words{grid-template-columns:fit-content(42%) max-content minmax(0,1fr)}
+ .row{font-size:21px}
+ .mean{grid-column:3;padding-left:12px;font-size:17px;color:var(--soft)}
+ .mean em{margin-left:0;display:block}
+ .det{grid-column:1/-1;margin:4px 0 14px;border-radius:12px;position:relative}
+ .opts,.sufs>li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .det{animation:open .18s ease-out}@keyframes open{from{opacity:0;transform:translateY(-6px)}}
+ .bar i{transition:width .25s}
+}
+</style>
+<link rel="stylesheet" href="looks.css">
+<script>try{document.documentElement.dataset.pal=(JSON.parse(localStorage.getItem('fince-tema'))||{}).k||'buz'}catch(_){}</script></head><body data-v="aile">
+<header>
+ <h1>Fince kelime aileleri</h1>
+ <div id="qwrap"><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Kelime ara" placeholder="Fince ya da Türkçe ara: jaa, buz…"></div>
+ <nav aria-label="Bölümler"><a href="#kokler">Kökler</a><a href="#alistirma">Alıştırma</a><a href="#cumleler">Cümleler</a><a href="#ekler">Ekler</a></nav>
+</header>
+<main id="lib">
+ <aside>
+  <div class="filters" id="filters">
+   <select id="fTheme" aria-label="Konu"><option value="">Tüm konular</option></select>
+   <select id="fLevel" aria-label="Seviye"><option value="">Tüm seviyeler</option></select>
+  </div>
+  <div id="list"><p>Kelimeler yükleniyor…</p></div>
+ </aside>
+ <section id="fam" aria-live="polite"></section>
+</main>
+<section id="prac" class="page" hidden></section>
+<section id="sufs" class="page" hidden></section>
+<section id="cum" class="page" hidden></section>
+<footer><p id="foot"></p></footer>
+<div id="tema"><button id="temaBtn" aria-label="Kapının rengini değiştir" title="Tıkla: renk seç. Sürükle: başka yere yapıştır." aria-expanded="false" aria-controls="temalar"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="body" fill-rule="evenodd" d="M24 4C12.500 4 3.500 12.600 3.500 23.800S12.600 43.500 23.600 43.500c3.300 0 5-2 5-4.500 0-2.800-2.200-3.700-2.200-6.200 0-2.400 1.900-4 4.700-4h5.400c5.200 0 8.500-3.600 8.500-8.400C45 11 35.500 4 24 4ZM16 28.500a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200Z"/><circle class="p1" cx="11.700" cy="22" r="4"/><circle class="p2" cx="18.600" cy="12.700" r="4"/><circle class="p3" cx="29.800" cy="11.800" r="4"/><circle class="p4" cx="37.400" cy="19.500" r="4"/></svg></button><div id="temalar" role="group" aria-label="Kapının rengi" hidden></div></div>
+<script src="app.js"></script>
+</body></html>
