@@ -8,7 +8,10 @@
 .skin .det .eq small,.skin .det .ex span,.skin .det .soft{color:var(--soft)}
 
 /* ---- 3. buzdolabı kapısı ---- */
-[data-look=kapi] body{font-family:"Bitter",Georgia,serif;background:linear-gradient(100deg,color-mix(in srgb,var(--bg) 82%,#fff) 0,var(--bg) 34%,color-mix(in srgb,var(--bg) 95%,#000) 78%,color-mix(in srgb,var(--bg) 87%,#000) 100%) fixed}
+[data-look=kapi]{background:var(--bg)}
+/* 100lvh: telefonda adres çubuğu gizlenince açılan yer de boyalı kalır */
+[data-look=kapi] body::before{content:"";position:fixed;z-index:-1;top:0;left:0;right:0;height:100vh;height:100lvh;pointer-events:none;background:linear-gradient(100deg,color-mix(in srgb,var(--bg) 82%,#fff) 0,var(--bg) 34%,color-mix(in srgb,var(--bg) 95%,#000) 78%,color-mix(in srgb,var(--bg) 87%,#000) 100%)}
+[data-look=kapi] body{font-family:"Bitter",Georgia,serif;background:none}
 [data-look=kapi] :is(header h1,h2,h3,.sheet .tr){font-family:"Baloo 2","Arial Rounded MT Bold",sans-serif;font-weight:800}
 [data-look=kapi] header h1{font-size:23px}
 [data-look=kapi] :is(#q,select,.picks button,.opts button,#ans,#list button){background:#fff}
@@ -69,7 +72,7 @@
 :root[data-pal=portakal]{--bg:#f8835b;--sh:#4f1604;--ink:#1c2619;--soft:#1c2619;--cink:#253122;--csoft:#4b5647;--ice:#b33a13;--root:#a93510;--root2:#2f6236;--btn:#253122;--onbtn:#fbe6a0;--note:#fbe6a0;--l0:#fbe6a0;--l1:#253122;--l2:#fff;--l3:#253122;--b1:#fbe6a0;--b1ink:#253122;--plus:#253122;--plusink:#fbe6a0}
 /* 340 */
 :root[data-pal=celik]{--bg:#b6bfc1;--sh:#2b3335;--ink:#111314;--soft:#363c3e;--cink:#111314;--csoft:#4a5153;--ice:#c5401a;--root:#b53814;--root2:#006d5e;--note:#d2f2ec;--l0:#cf4417;--l1:#00806e;--l2:#111314;--l3:#fff;--b1:#b6bfc1;--b1ink:#111314;--plus:#111314;--plusink:#fff}
-[data-pal=celik] body{background:repeating-linear-gradient(90deg,#ffffff12 0 1px,#0000 1px 3px,#0000000a 3px 4px,#0000 4px 7px) fixed,linear-gradient(100deg,#cfd6d8 0,#b6bfc1 30%,#c6cdcf 55%,#adb6b8 80%,#a2abad 100%) fixed}
+[data-look=kapi][data-pal=celik] body::before{background:repeating-linear-gradient(90deg,#ffffff12 0 1px,#0000 1px 3px,#0000000a 3px 4px,#0000 4px 7px),linear-gradient(100deg,#cfd6d8 0,#b6bfc1 30%,#c6cdcf 55%,#adb6b8 80%,#a2abad 100%)}
 /* 338 */
 :root[data-pal=gece]{--bg:#004f46;--sh:#001a16;--ink:#fff1d2;--soft:#d6dcc8;--cink:#0b2f2a;--csoft:#47605a;--ice:#a62c37;--root:#a62c37;--root2:#00624f;--btn:#fcb315;--onbtn:#0b2f2a;--note:#ffdf97;--l0:#fcb315;--l1:#ded0d6;--l2:#fcb315;--l3:#e4616c;--b1:#fcb315;--b1ink:#0b2f2a;--plus:#0b2f2a;--plusink:#fcb315}
 

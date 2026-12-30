@@ -267,7 +267,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#temal
 mag.addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('#tema')) menu(false); });
 const watch = new MutationObserver(() => later());
 ['#lib', '#prac', '#sufs'].forEach(q => watch.observe($(q), { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] }));
-addEventListener('hashchange', () => later(true)); addEventListener('resize', () => { menu(false); later(true); });
+addEventListener('hashchange', () => later(true)); let magW = innerWidth; addEventListener('resize', () => { if (innerWidth === magW && matchMedia('(pointer:coarse)').matches) return; magW = innerWidth; menu(false); later(true); });
 document.fonts?.ready.then(() => later(true));
 
 // Yazılıştaki her parçanın altına anlamı: kök, öteki kök ve düz parçalar sözlük biçimlerinden sırayla
@@ -303,7 +303,8 @@ function drawFam() {
 <div class="tray"><p>Bir parçaya dokun, <b lang="fi">${esc(r.w)}</b> ile birleşsin. Önce ne çıkacağını tahmin et.</p><div>${all.map(piece).join('')}</div></div>
 <div class="list"><h3>Kurduğun kelimeler</h3><ul>${got.map(x => `<li><b lang="fi">${esc(x.w)}</b> ${esc(x.tr)}</li>`).join('')}</ul>${got.length < all.length ? `<button class="lnk" data-all>Kalan ${all.length - got.length} kelimeyi de göster</button>` : ''}</div></div>`;
 };
-let rz = 0; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => roots.length && document.body.dataset.v === 'aile' && drawFam(), 120); });
+// Telefonda kaydırınca adres çubuğu yalnızca yüksekliği değiştirir; o zaman yeniden çizmek parçaları oynatır
+let rz = 0, famW = innerWidth; addEventListener('resize', () => { if (innerWidth === famW) return; famW = innerWidth; clearTimeout(rz); rz = setTimeout(() => roots.length && document.body.dataset.v === 'aile' && drawFam(), 120); });
 
 /* ---- gezinme ---- */
 const go = h => { if (location.hash === '#' + h) route(); else location.hash = h; };
